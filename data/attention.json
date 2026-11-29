@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T14:01+09:00",
+ "generated_at": "2026-11-29T13:03+09:00",
  "source": [
   "wikimedia-pageviews",
   "google-trends-kr-rss"
@@ -28,36 +28,28 @@
   "method": "daily counts vs preceding 28 calendar days; median/MAD * 1.4826",
   "trends_hits": "matching item titles and news titles; one hit per matching title"
  },
- "status": "normal",
+ "status": "watch",
  "alerts": [],
- "watch": [],
+ "watch": [
+  "한국 인기 검색어 관심도 증가"
+ ],
  "wiki": {
   "status": "normal",
   "latest": {
-   "date": "2026-11-27",
-   "total": 18959,
+   "date": "2026-11-28",
+   "total": 18852,
    "documents": {
-    "North_Korea": 6175,
-    "Korean_War": 4122,
-    "Korean_Demilitarized_Zone": 833,
-    "Kim_Jong_Un": 7829
+    "North_Korea": 6535,
+    "Korean_War": 4349,
+    "Korean_Demilitarized_Zone": 950,
+    "Kim_Jong_Un": 7018
    },
    "base_n": 28,
-   "median": 24643.5,
-   "z": -1.0379379323889295,
+   "median": 24128.5,
+   "z": -0.9644852282867898,
    "status": "normal"
   },
   "series": [
-   {
-    "date": "2026-09-29",
-    "total": 18375,
-    "documents": {
-     "North_Korea": 6884,
-     "Korean_War": 4994,
-     "Korean_Demilitarized_Zone": 1294,
-     "Kim_Jong_Un": 5203
-    }
-   },
    {
     "date": "2026-09-30",
     "total": 19421,
@@ -647,23 +639,34 @@
      "Korean_Demilitarized_Zone": 833,
      "Kim_Jong_Un": 7829
     }
+   },
+   {
+    "date": "2026-11-28",
+    "total": 18852,
+    "documents": {
+     "North_Korea": 6535,
+     "Korean_War": 4349,
+     "Korean_Demilitarized_Zone": 950,
+     "Kim_Jong_Un": 7018
+    }
    }
   ],
   "missing_articles": []
  },
  "trends": {
-  "hits": 2,
+  "hits": 3,
   "items": 10,
   "titles": [
-   "'방공레이더 지휘통제' 미 공군 핵심 시스템까지 해킹에 뚫렸다",
-   "연말 극장가는 ‘듄스데이’?… 1조원 흥행 전쟁 막 올랐다"
+   "최근 북한의 군사분계선 침범과 우라늄 농축 시설 공개에 대한 최신 뉴스 알려줘",
+   "[한반도브리핑] 외교·안보 '자주파' 동반 퇴진…김정은, 핵시설 시찰",
+   "트럼프, 관세 압박 재개...북, 전술핵 위협 노골화"
   ],
-  "date": "2026-11-28",
-  "samples": 20,
-  "base_n": 19,
-  "median": 0,
+  "date": "2026-11-29",
+  "samples": 21,
+  "base_n": 20,
+  "median": 0.0,
   "z": null,
-  "status": "normal",
-  "note": "평소 0건 대비 2건 · MAD 0"
+  "status": "watch",
+  "note": "평소 0건 대비 3건 · MAD 0"
  }
 }

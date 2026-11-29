@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-28T13:59+09:00",
- "today": "2026-11-28",
+ "generated_at": "2026-11-29T12:56+09:00",
+ "today": "2026-11-29",
  "recent_days": 30,
  "norm_labels": {
   "1": "일반 주의",
@@ -65,7 +65,7 @@
    "level": 0,
    "level_norm": 1,
    "level_text": "危険情報なし",
-   "updated": "2026-11-28T13:45+09:00",
+   "updated": "2026-11-29T12:35+09:00",
    "url": "https://www.anzen.mofa.go.jp/od/ryojiMail.html?countryCd=003",
    "changed": null,
    "latest": {
@@ -152,17 +152,10 @@
    "title": "北朝鮮による未詳発射体発射（第１報）",
    "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=168754",
    "severity": "watch"
-  },
-  {
-   "source": "일본 외무성 위험정보·영사메일",
-   "date": "2026-10-29T14:06+09:00",
-   "title": "北朝鮮によるミサイル発射（第２報）",
-   "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=168632",
-   "severity": "watch"
   }
  ],
  "counts": {
   "critical": 0,
-  "watch": 3
+  "watch": 2
  }
 }
