@@ -54,7 +54,7 @@
   "level": 0,
   "level_norm": 1,
   "level_text": "危険情報なし",
-  "updated": "2026-11-30T13:11+09:00",
+  "updated": "2026-12-01T21:01+09:00",
   "url": "https://www.anzen.mofa.go.jp/od/ryojiMail.html?countryCd=003",
   "seen": [
    "169084",
@@ -183,9 +183,10 @@
   "level": 1,
   "level_norm": 1,
   "level_text": "Keine Reisewarnung (경고 없음)",
-  "updated": "2026-11-27T18:39+09:00",
+  "updated": "2026-11-30T18:57+09:00",
   "url": "https://www.auswaertiges-amt.de/de/service/laender/korearepublik-node/korearepubliksicherheit-216132",
   "seen": [
+   1796032672,
    1795772350,
    1793783152,
    1791886104
