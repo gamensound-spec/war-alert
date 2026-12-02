@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T21:18+09:00",
+ "generated_at": "2026-12-03T03:35+09:00",
  "source": "gdelt-doc",
  "query": "(\"north korea\" OR \"korean peninsula\") (war OR missile OR attack OR invasion OR evacuation OR troops)",
  "config": {
@@ -632,7 +632,7 @@
    "url": "http://www.thegazette.com/news/world/north-korean-leader-kim-jong-un-meets-xi-as-he-begins-his-first-state-visit/article_e70fa84a-58af-5629-8635-a3e5274321a9.html",
    "domain": "thegazette.com",
    "language": "English",
-   "country": "United States",
+   "country": null,
    "date": "2026-12-01"
   },
   {
@@ -640,7 +640,7 @@
    "url": "https://timesofindia.indiatimes.com/world/china/kim-meets-xi-in-beijing-as-china-and-north-korea-seek-to-strengthen-ties-and-regional-clout/articleshow/136324610.cms",
    "domain": "timesofindia.indiatimes.com",
    "language": "English",
-   "country": "India",
+   "country": null,
    "date": "2026-12-01"
   },
   {
@@ -648,7 +648,7 @@
    "url": "https://www.cbsnews.com/news/china-kim-jong-un-state-visit-xi-jinping-north-korea-nuclear-power-status/",
    "domain": "cbsnews.com",
    "language": "English",
-   "country": "United States",
+   "country": null,
    "date": "2026-12-01"
   },
   {
@@ -656,7 +656,7 @@
    "url": "https://www.wxii12.com/article/kim-jong-un-beijing-first-state-visit-china-2026/74573538",
    "domain": "wxii12.com",
    "language": "English",
-   "country": "United States",
+   "country": null,
    "date": "2026-12-01"
   },
   {
@@ -664,7 +664,7 @@
    "url": "https://www.stuttgarter-zeitung.de/politik/nordkorea-was-macht-kim-in-peking-hintergruende-einer-ueberraschenden-reise-79803817.html",
    "domain": "stuttgarter-zeitung.de",
    "language": "German",
-   "country": "Germany",
+   "country": null,
    "date": "2026-12-01"
   },
   {
@@ -672,7 +672,7 @@
    "url": "https://www.indiablooms.com/world/north-koreas-kim-jong-un-arrives-in-beijing-for-first-state-visit-to-china-set-to-meet-xi-jinping/details",
    "domain": "indiablooms.com",
    "language": "English",
-   "country": "India",
+   "country": null,
    "date": "2026-12-01"
   },
   {
@@ -680,7 +680,7 @@
    "url": "https://www.lsm.lv/raksts/zinas/arzemes/01.12.2026-kars-ukraina-fotografu-acim-2026-gada-30-novembris.a674151/",
    "domain": "lsm.lv",
    "language": "Latvian",
-   "country": "Latvia",
+   "country": null,
    "date": "2026-12-01"
   },
   {
@@ -688,7 +688,7 @@
    "url": "https://www.lsm.lv/raksts/zinas/arzemes/01.12.2026-ukraina-bridina-par-iespejamo-krievijas-uzbrukumu-kijivas-tiltiem.a674172/",
    "domain": "lsm.lv",
    "language": "Latvian",
-   "country": "Latvia",
+   "country": null,
    "date": "2026-12-01"
   },
   {
@@ -696,7 +696,7 @@
    "url": "https://www.chinatimes.com/realtimenews/20261201004018-260408",
    "domain": "chinatimes.com",
    "language": "Chinese",
-   "country": "Taiwan",
+   "country": null,
    "date": "2026-12-01"
   },
   {
@@ -704,7 +704,7 @@
    "url": "https://news.webindia123.com/news/Articles/World/20261201/4526686.html",
    "domain": "news.webindia123.com",
    "language": "English",
-   "country": "India",
+   "country": null,
    "date": "2026-12-01"
   },
   {
@@ -712,7 +712,7 @@
    "url": "https://www.koreatimes.com/article/11633371",
    "domain": "koreatimes.com",
    "language": "Korean",
-   "country": "South Korea",
+   "country": null,
    "date": "2026-11-30"
   },
   {
@@ -720,7 +720,7 @@
    "url": "https://www.hna.de/politik/kim-jong-un-im-panzerzug-das-steckt-hinter-der-reise-nach-china-zr-94616847.html",
    "domain": "hna.de",
    "language": "German",
-   "country": "Germany",
+   "country": null,
    "date": "2026-12-01"
   }
  ]

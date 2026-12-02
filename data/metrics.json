@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-01T21:14+09:00",
- "today": "2026-12-01",
+ "generated_at": "2026-12-03T03:31+09:00",
+ "today": "2026-12-03",
  "config": {
   "z_alert": 2.5,
   "min_history": 4,
@@ -18,7 +18,9 @@
    "JW Marriott Seoul"
   ]
  },
- "alerts": [],
+ "alerts": [
+  "D+14 (목): 하얏트 ₩593,391 / 대조군 중앙 ₩867,648 → 비율 0.68 | z(비율) -1.69 | z(대조군) +4.21  ← 서울 고급호텔 전반 급등 (행사 여부 확인)"
+ ],
  "series": [
   {
    "date": "2026-10-26",
@@ -499,6 +501,19 @@
    "ratio": 0.891,
    "z_ratio": -0.2246,
    "z_control": -1.6146,
+   "history_n": 5
+  },
+  {
+   "date": "2026-12-03",
+   "offset": 1,
+   "weekday": 4,
+   "target_price": 607202.0,
+   "target_status": "ok",
+   "control_median": 866138.5,
+   "control_n": 4,
+   "ratio": 0.701,
+   "z_ratio": 0.0155,
+   "z_control": -1.647,
    "history_n": 5
   },
   {
@@ -983,6 +998,19 @@
    "history_n": 5
   },
   {
+   "date": "2026-12-03",
+   "offset": 3,
+   "weekday": 6,
+   "target_price": 559130.0,
+   "target_status": "ok",
+   "control_median": 699290.5,
+   "control_n": 4,
+   "ratio": 0.7996,
+   "z_ratio": 1.6122,
+   "z_control": -2.8727,
+   "history_n": 5
+  },
+  {
    "date": "2026-10-26",
    "offset": 7,
    "weekday": 0,
@@ -1461,6 +1489,19 @@
    "ratio": 0.753,
    "z_ratio": -0.6519,
    "z_control": -2.6364,
+   "history_n": 5
+  },
+  {
+   "date": "2026-12-03",
+   "offset": 7,
+   "weekday": 3,
+   "target_price": 583648.0,
+   "target_status": "ok",
+   "control_median": 703888.0,
+   "control_n": 4,
+   "ratio": 0.8292,
+   "z_ratio": -0.2348,
+   "z_control": -1.38,
    "history_n": 5
   },
   {
@@ -1943,83 +1984,56 @@
    "z_ratio": -0.8883,
    "z_control": 1.8502,
    "history_n": 5
+  },
+  {
+   "date": "2026-12-03",
+   "offset": 14,
+   "weekday": 3,
+   "target_price": 593391.0,
+   "target_status": "ok",
+   "control_median": 867648.5,
+   "control_n": 4,
+   "ratio": 0.6839,
+   "z_ratio": -1.6898,
+   "z_control": 4.2059,
+   "history_n": 5
   }
  ],
  "latest_hotels": [
   {
    "offset": 1,
-   "checkin": "2026-12-02",
-   "hotel": "Grand Hyatt Seoul",
-   "role": "target",
-   "price": 622351.0,
-   "status": "ok"
-  },
-  {
-   "offset": 1,
-   "checkin": "2026-12-02",
-   "hotel": "The Shilla Seoul",
-   "role": "control",
-   "price": 464859.0,
-   "status": "ok"
-  },
-  {
-   "offset": 1,
-   "checkin": "2026-12-02",
-   "hotel": "Banyan Tree Seoul",
-   "role": "control",
-   "price": 798038.0,
-   "status": "ok"
-  },
-  {
-   "offset": 1,
-   "checkin": "2026-12-02",
-   "hotel": "Four Seasons Seoul",
-   "role": "control",
-   "price": 1131576.0,
-   "status": "ok"
-  },
-  {
-   "offset": 1,
-   "checkin": "2026-12-02",
-   "hotel": "JW Marriott Seoul",
-   "role": "control",
-   "price": 598944.0,
-   "status": "ok"
-  },
-  {
-   "offset": 3,
    "checkin": "2026-12-04",
    "hotel": "Grand Hyatt Seoul",
    "role": "target",
-   "price": 547054.0,
+   "price": 607202.0,
    "status": "ok"
   },
   {
-   "offset": 3,
+   "offset": 1,
    "checkin": "2026-12-04",
    "hotel": "The Shilla Seoul",
    "role": "control",
-   "price": 628367.0,
+   "price": 771553.0,
    "status": "ok"
   },
   {
-   "offset": 3,
+   "offset": 1,
    "checkin": "2026-12-04",
    "hotel": "Banyan Tree Seoul",
    "role": "control",
-   "price": 965893.0,
+   "price": 960724.0,
    "status": "ok"
   },
   {
-   "offset": 3,
+   "offset": 1,
    "checkin": "2026-12-04",
    "hotel": "Four Seasons Seoul",
    "role": "control",
-   "price": 1165952.0,
+   "price": 988103.0,
    "status": "ok"
   },
   {
-   "offset": 3,
+   "offset": 1,
    "checkin": "2026-12-04",
    "hotel": "JW Marriott Seoul",
    "role": "control",
@@ -2027,83 +2041,123 @@
    "status": "ok"
   },
   {
-   "offset": 7,
-   "checkin": "2026-12-08",
+   "offset": 3,
+   "checkin": "2026-12-06",
    "hotel": "Grand Hyatt Seoul",
    "role": "target",
-   "price": 547054.0,
+   "price": 559130.0,
    "status": "ok"
   },
   {
-   "offset": 7,
-   "checkin": "2026-12-08",
+   "offset": 3,
+   "checkin": "2026-12-06",
    "hotel": "The Shilla Seoul",
    "role": "control",
-   "price": 471743.0,
+   "price": 521614.0,
    "status": "ok"
   },
   {
-   "offset": 7,
-   "checkin": "2026-12-08",
+   "offset": 3,
+   "checkin": "2026-12-06",
    "hotel": "Banyan Tree Seoul",
    "role": "control",
-   "price": 818186.0,
+   "price": 799637.0,
    "status": "ok"
   },
   {
-   "offset": 7,
-   "checkin": "2026-12-08",
+   "offset": 3,
+   "checkin": "2026-12-06",
    "hotel": "Four Seasons Seoul",
    "role": "control",
-   "price": 993824.0,
+   "price": 1117332.0,
+   "status": "ok"
+  },
+  {
+   "offset": 3,
+   "checkin": "2026-12-06",
+   "hotel": "JW Marriott Seoul",
+   "role": "control",
+   "price": 598944.0,
    "status": "ok"
   },
   {
    "offset": 7,
-   "checkin": "2026-12-08",
-   "hotel": "JW Marriott Seoul",
-   "role": "control",
-   "price": 634880.0,
-   "status": "ok"
-  },
-  {
-   "offset": 14,
-   "checkin": "2026-12-15",
+   "checkin": "2026-12-10",
    "hotel": "Grand Hyatt Seoul",
    "role": "target",
-   "price": 598476.0,
+   "price": 583648.0,
    "status": "ok"
   },
   {
-   "offset": 14,
-   "checkin": "2026-12-15",
+   "offset": 7,
+   "checkin": "2026-12-10",
    "hotel": "The Shilla Seoul",
    "role": "control",
-   "price": 471568.0,
+   "price": 485877.0,
    "status": "ok"
   },
   {
-   "offset": 14,
-   "checkin": "2026-12-15",
+   "offset": 7,
+   "checkin": "2026-12-10",
    "hotel": "Banyan Tree Seoul",
    "role": "control",
-   "price": 1065229.0,
+   "price": 808832.0,
    "status": "ok"
   },
   {
-   "offset": 14,
-   "checkin": "2026-12-15",
+   "offset": 7,
+   "checkin": "2026-12-10",
    "hotel": "Four Seasons Seoul",
    "role": "control",
-   "price": 1038777.0,
+   "price": 1126974.0,
+   "status": "ok"
+  },
+  {
+   "offset": 7,
+   "checkin": "2026-12-10",
+   "hotel": "JW Marriott Seoul",
+   "role": "control",
+   "price": 598944.0,
    "status": "ok"
   },
   {
    "offset": 14,
-   "checkin": "2026-12-15",
+   "checkin": "2026-12-17",
+   "hotel": "Grand Hyatt Seoul",
+   "role": "target",
+   "price": 593391.0,
+   "status": "ok"
+  },
+  {
+   "offset": 14,
+   "checkin": "2026-12-17",
+   "hotel": "The Shilla Seoul",
+   "role": "control",
+   "price": 471165.0,
+   "status": "ok"
+  },
+  {
+   "offset": 14,
+   "checkin": "2026-12-17",
+   "hotel": "Banyan Tree Seoul",
+   "role": "control",
+   "price": 1143930.0,
+   "status": "ok"
+  },
+  {
+   "offset": 14,
+   "checkin": "2026-12-17",
+   "hotel": "Four Seasons Seoul",
+   "role": "control",
+   "price": 1130800.0,
+   "status": "ok"
+  },
+  {
+   "offset": 14,
+   "checkin": "2026-12-17",
    "hotel": "JW Marriott Seoul",
    "role": "control",
-   "price": 622880.0,
+   "price": 604497.0,
    "status": "ok"
   }
  ]
