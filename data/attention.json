@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T03:35+09:00",
+ "generated_at": "2026-12-04T07:24+09:00",
  "source": [
   "wikimedia-pageviews",
   "google-trends-kr-rss"
@@ -28,38 +28,26 @@
   "method": "daily counts vs preceding 28 calendar days; median/MAD * 1.4826",
   "trends_hits": "matching item titles and news titles; one hit per matching title"
  },
- "status": "watch",
+ "status": "normal",
  "alerts": [],
- "watch": [
-  "위키피디아 관심도 증가"
- ],
+ "watch": [],
  "wiki": {
-  "status": "watch",
+  "status": "normal",
   "latest": {
-   "date": "2026-12-01",
-   "total": 37626,
+   "date": "2026-12-02",
+   "total": 31733,
    "documents": {
-    "North_Korea": 9753,
-    "Korean_War": 8920,
-    "Korean_Demilitarized_Zone": 1120,
-    "Kim_Jong_Un": 17833
+    "North_Korea": 7748,
+    "Korean_War": 9840,
+    "Korean_Demilitarized_Zone": 980,
+    "Kim_Jong_Un": 13165
    },
    "base_n": 28,
    "median": 23336.0,
-   "z": 3.1957801568038944,
-   "status": "watch"
+   "z": 1.8778842530918334,
+   "status": "normal"
   },
   "series": [
-   {
-    "date": "2026-10-03",
-    "total": 17266,
-    "documents": {
-     "North_Korea": 6445,
-     "Korean_War": 4665,
-     "Korean_Demilitarized_Zone": 994,
-     "Kim_Jong_Un": 5162
-    }
-   },
    {
     "date": "2026-10-04",
     "total": 18169,
@@ -649,6 +637,16 @@
      "Korean_Demilitarized_Zone": 1120,
      "Kim_Jong_Un": 17833
     }
+   },
+   {
+    "date": "2026-12-02",
+    "total": 31733,
+    "documents": {
+     "North_Korea": 7748,
+     "Korean_War": 9840,
+     "Korean_Demilitarized_Zone": 980,
+     "Kim_Jong_Un": 13165
+    }
    }
   ],
   "missing_articles": []
@@ -657,10 +655,10 @@
   "hits": 0,
   "items": 10,
   "titles": [],
-  "date": "2026-12-03",
-  "samples": 24,
-  "base_n": 23,
-  "median": 0,
+  "date": "2026-12-04",
+  "samples": 25,
+  "base_n": 24,
+  "median": 0.0,
   "z": null,
   "status": "normal",
   "note": "평소 0건 대비 0건 · MAD 0"

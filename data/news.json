@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T03:35+09:00",
+ "generated_at": "2026-12-04T07:24+09:00",
  "source": "gdelt-doc",
  "query": "(\"north korea\" OR \"korean peninsula\") (war OR missile OR attack OR invasion OR evacuation OR troops)",
  "config": {
@@ -10,42 +10,26 @@
   "ratio_alert": 2.0
  },
  "alerts": [],
- "watch": [],
+ "watch": [
+  "기사량 증가: 평소의 2.4배 (z +2.5)"
+ ],
  "latest": {
   "date": "2026-11-30",
   "share": 27.816,
   "count": 92,
-  "tone": null,
+  "tone": 0.6378,
   "base_n": 28,
-  "median": 13.639,
-  "ratio": 2.04,
-  "z": 1.81
+  "median": 11.627,
+  "ratio": 2.39,
+  "z": 2.5
  },
  "series": [
-  {
-   "date": "2026-09-03",
-   "count": 72,
-   "total": 120602,
-   "share": 5.97,
-   "tone": null,
-   "source": "gdelt-doc",
-   "partial": false
-  },
-  {
-   "date": "2026-09-04",
-   "count": 95,
-   "total": 156481,
-   "share": 6.071,
-   "tone": null,
-   "source": "gdelt-doc",
-   "partial": false
-  },
   {
    "date": "2026-09-05",
    "count": 43,
    "total": 102774,
    "share": 4.184,
-   "tone": null,
+   "tone": -2.1451,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -54,7 +38,7 @@
    "count": 42,
    "total": 98645,
    "share": 4.258,
-   "tone": null,
+   "tone": -4.0756,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -63,7 +47,7 @@
    "count": 246,
    "total": 118079,
    "share": 20.834,
-   "tone": null,
+   "tone": -1.5563,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -72,7 +56,7 @@
    "count": 114,
    "total": 77318,
    "share": 14.744,
-   "tone": null,
+   "tone": -0.6972,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -81,7 +65,7 @@
    "count": 127,
    "total": 158938,
    "share": 7.991,
-   "tone": null,
+   "tone": -2.0538,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -90,7 +74,7 @@
    "count": 125,
    "total": 155062,
    "share": 8.061,
-   "tone": null,
+   "tone": -1.163,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -99,7 +83,7 @@
    "count": 118,
    "total": 154253,
    "share": 7.65,
-   "tone": null,
+   "tone": -2.4763,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -108,7 +92,7 @@
    "count": 195,
    "total": 120863,
    "share": 16.134,
-   "tone": null,
+   "tone": -2.0004,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -117,16 +101,16 @@
    "count": 20,
    "total": 29203,
    "share": 6.849,
-   "tone": null,
+   "tone": -1.2516,
    "source": "gdelt-doc",
-   "partial": true
+   "partial": false
   },
   {
    "date": "2026-09-20",
    "count": 292,
    "total": 105485,
    "share": 27.682,
-   "tone": null,
+   "tone": -2.3591,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -135,7 +119,7 @@
    "count": 175,
    "total": 108510,
    "share": 16.128,
-   "tone": null,
+   "tone": -3.226,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -144,7 +128,7 @@
    "count": 184,
    "total": 105779,
    "share": 17.395,
-   "tone": null,
+   "tone": -1.401,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -153,7 +137,7 @@
    "count": 319,
    "total": 149817,
    "share": 21.293,
-   "tone": null,
+   "tone": -1.9387,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -162,7 +146,7 @@
    "count": 322,
    "total": 155942,
    "share": 20.649,
-   "tone": null,
+   "tone": -2.3174,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -171,7 +155,7 @@
    "count": 150,
    "total": 58811,
    "share": 25.505,
-   "tone": null,
+   "tone": -1.4612,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -180,7 +164,7 @@
    "count": 88,
    "total": 77392,
    "share": 11.371,
-   "tone": null,
+   "tone": -3.1422,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -189,7 +173,7 @@
    "count": 272,
    "total": 121105,
    "share": 22.46,
-   "tone": null,
+   "tone": -3.5538,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -198,7 +182,7 @@
    "count": 602,
    "total": 134919,
    "share": 44.619,
-   "tone": null,
+   "tone": -4.02,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -207,7 +191,7 @@
    "count": 193,
    "total": 111356,
    "share": 17.332,
-   "tone": null,
+   "tone": -2.9385,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -216,7 +200,7 @@
    "count": 168,
    "total": 174731,
    "share": 9.615,
-   "tone": null,
+   "tone": -2.6307,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -225,7 +209,7 @@
    "count": 136,
    "total": 61712,
    "share": 22.038,
-   "tone": null,
+   "tone": -3.4042,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -234,7 +218,7 @@
    "count": 2,
    "total": 3958,
    "share": 5.053,
-   "tone": null,
+   "tone": -1.7031,
    "source": "gdelt-doc",
    "partial": true
   },
@@ -243,7 +227,7 @@
    "count": 1,
    "total": 678,
    "share": 14.749,
-   "tone": null,
+   "tone": -2.8986,
    "source": "gdelt-doc",
    "partial": true
   },
@@ -252,7 +236,7 @@
    "count": 6,
    "total": 1836,
    "share": 32.68,
-   "tone": null,
+   "tone": -1.2957,
    "source": "gdelt-doc",
    "partial": true
   },
@@ -261,7 +245,7 @@
    "count": 92,
    "total": 95273,
    "share": 9.656,
-   "tone": null,
+   "tone": -1.76,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -270,7 +254,7 @@
    "count": 104,
    "total": 150288,
    "share": 6.92,
-   "tone": null,
+   "tone": -1.9895,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -279,7 +263,7 @@
    "count": 93,
    "total": 94046,
    "share": 9.889,
-   "tone": null,
+   "tone": -2.0199,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -288,7 +272,7 @@
    "count": 40,
    "total": 76163,
    "share": 5.252,
-   "tone": null,
+   "tone": -1.7025,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -297,7 +281,7 @@
    "count": 138,
    "total": 146057,
    "share": 9.448,
-   "tone": null,
+   "tone": -3.2167,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -306,7 +290,7 @@
    "count": 248,
    "total": 156425,
    "share": 15.854,
-   "tone": null,
+   "tone": -3.4316,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -315,7 +299,7 @@
    "count": 190,
    "total": 166970,
    "share": 11.379,
-   "tone": null,
+   "tone": -3.5409,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -324,7 +308,7 @@
    "count": 147,
    "total": 123805,
    "share": 11.874,
-   "tone": null,
+   "tone": -4.3495,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -333,7 +317,7 @@
    "count": 114,
    "total": 69302,
    "share": 16.45,
-   "tone": null,
+   "tone": -2.786,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -342,7 +326,7 @@
    "count": 244,
    "total": 77623,
    "share": 31.434,
-   "tone": null,
+   "tone": -0.6895,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -351,7 +335,7 @@
    "count": 66,
    "total": 31912,
    "share": 20.682,
-   "tone": null,
+   "tone": -1.1035,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -360,7 +344,7 @@
    "count": 6,
    "total": 4483,
    "share": 13.384,
-   "tone": null,
+   "tone": -2.8178,
    "source": "gdelt-doc",
    "partial": true
   },
@@ -369,7 +353,7 @@
    "count": 4,
    "total": 2218,
    "share": 18.034,
-   "tone": null,
+   "tone": -3.0834,
    "source": "gdelt-doc",
    "partial": true
   },
@@ -378,7 +362,7 @@
    "count": 12,
    "total": 5672,
    "share": 21.157,
-   "tone": null,
+   "tone": -3.058,
    "source": "gdelt-doc",
    "partial": true
   },
@@ -387,7 +371,7 @@
    "count": 10,
    "total": 2220,
    "share": 45.045,
-   "tone": null,
+   "tone": -5.1021,
    "source": "gdelt-doc",
    "partial": true
   },
@@ -396,7 +380,7 @@
    "count": 7,
    "total": 7479,
    "share": 9.36,
-   "tone": null,
+   "tone": -4.1554,
    "source": "gdelt-doc",
    "partial": true
   },
@@ -405,7 +389,7 @@
    "count": 44,
    "total": 55749,
    "share": 7.893,
-   "tone": null,
+   "tone": -2.9597,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -414,7 +398,7 @@
    "count": 46,
    "total": 29862,
    "share": 15.404,
-   "tone": null,
+   "tone": -2.0514,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -423,16 +407,16 @@
    "count": 18,
    "total": 28220,
    "share": 6.378,
-   "tone": null,
+   "tone": -2.9068,
    "source": "gdelt-doc",
-   "partial": true
+   "partial": false
   },
   {
    "date": "2026-11-09",
    "count": 18,
    "total": 13394,
    "share": 13.439,
-   "tone": null,
+   "tone": -1.1308,
    "source": "gdelt-doc",
    "partial": true
   },
@@ -441,16 +425,16 @@
    "count": 34,
    "total": 27148,
    "share": 12.524,
-   "tone": null,
+   "tone": -2.6507,
    "source": "gdelt-doc",
-   "partial": true
+   "partial": false
   },
   {
    "date": "2026-11-11",
    "count": 20,
    "total": 21325,
    "share": 9.379,
-   "tone": null,
+   "tone": -2.763,
    "source": "gdelt-doc",
    "partial": true
   },
@@ -459,7 +443,7 @@
    "count": 39,
    "total": 21707,
    "share": 17.967,
-   "tone": null,
+   "tone": -3.2425,
    "source": "gdelt-doc",
    "partial": true
   },
@@ -468,7 +452,7 @@
    "count": 6,
    "total": 5213,
    "share": 11.51,
-   "tone": null,
+   "tone": -2.7208,
    "source": "gdelt-doc",
    "partial": true
   },
@@ -477,7 +461,7 @@
    "count": 5,
    "total": 3545,
    "share": 14.104,
-   "tone": null,
+   "tone": -3.7387,
    "source": "gdelt-doc",
    "partial": true
   },
@@ -486,7 +470,7 @@
    "count": 0,
    "total": 1819,
    "share": 0.0,
-   "tone": null,
+   "tone": 0,
    "source": "gdelt-doc",
    "partial": true
   },
@@ -495,7 +479,7 @@
    "count": 3,
    "total": 2280,
    "share": 13.158,
-   "tone": null,
+   "tone": -3.3985,
    "source": "gdelt-doc",
    "partial": true
   },
@@ -504,7 +488,7 @@
    "count": 6,
    "total": 3083,
    "share": 19.462,
-   "tone": null,
+   "tone": -1.6417,
    "source": "gdelt-doc",
    "partial": true
   },
@@ -513,7 +497,7 @@
    "count": 8,
    "total": 7959,
    "share": 10.052,
-   "tone": null,
+   "tone": -2.6567,
    "source": "gdelt-doc",
    "partial": true
   },
@@ -522,7 +506,7 @@
    "count": 24,
    "total": 29934,
    "share": 8.018,
-   "tone": null,
+   "tone": -0.7901,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -531,7 +515,7 @@
    "count": 5,
    "total": 15238,
    "share": 3.281,
-   "tone": null,
+   "tone": -1.9237,
    "source": "gdelt-doc",
    "partial": true
   },
@@ -540,7 +524,7 @@
    "count": 26,
    "total": 17835,
    "share": 14.578,
-   "tone": null,
+   "tone": -1.3409,
    "source": "gdelt-doc",
    "partial": true
   },
@@ -549,7 +533,7 @@
    "count": 12,
    "total": 8004,
    "share": 14.993,
-   "tone": null,
+   "tone": -2.8245,
    "source": "gdelt-doc",
    "partial": true
   },
@@ -558,7 +542,7 @@
    "count": 89,
    "total": 53231,
    "share": 16.72,
-   "tone": null,
+   "tone": -4.0741,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -567,7 +551,7 @@
    "count": 35,
    "total": 40220,
    "share": 8.702,
-   "tone": null,
+   "tone": -2.9606,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -576,7 +560,7 @@
    "count": 140,
    "total": 43436,
    "share": 32.231,
-   "tone": null,
+   "tone": -2.7639,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -585,16 +569,16 @@
    "count": 66,
    "total": 27412,
    "share": 24.077,
-   "tone": null,
+   "tone": -4.2902,
    "source": "gdelt-doc",
-   "partial": true
+   "partial": false
   },
   {
    "date": "2026-11-28",
    "count": 62,
    "total": 69718,
    "share": 8.893,
-   "tone": null,
+   "tone": -2.61,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -603,7 +587,7 @@
    "count": 49,
    "total": 68796,
    "share": 7.123,
-   "tone": null,
+   "tone": -2.6768,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -612,116 +596,37 @@
    "count": 92,
    "total": 33075,
    "share": 27.816,
-   "tone": null,
+   "tone": 0.6378,
    "source": "gdelt-doc",
    "partial": false
   },
   {
    "date": "2026-12-01",
-   "count": 65,
-   "total": 13764,
-   "share": 47.225,
-   "tone": null,
+   "count": 68,
+   "total": 20209,
+   "share": 33.648,
+   "tone": 0.8188,
+   "source": "gdelt-doc",
+   "partial": true
+  },
+  {
+   "date": "2026-12-02",
+   "count": 31,
+   "total": 24292,
+   "share": 12.761,
+   "tone": 1.3621,
+   "source": "gdelt-doc",
+   "partial": true
+  },
+  {
+   "date": "2026-12-03",
+   "count": 9,
+   "total": 11566,
+   "share": 7.781,
+   "tone": 0.9124,
    "source": "gdelt-doc",
    "partial": true
   }
  ],
- "articles": [
-  {
-   "title": "North Korean leader Kim Jong Un meets Xi as he begins his first state visit to China",
-   "url": "http://www.thegazette.com/news/world/north-korean-leader-kim-jong-un-meets-xi-as-he-begins-his-first-state-visit/article_e70fa84a-58af-5629-8635-a3e5274321a9.html",
-   "domain": "thegazette.com",
-   "language": "English",
-   "country": null,
-   "date": "2026-12-01"
-  },
-  {
-   "title": "Kim meets Xi in Beijing as China and North Korea seek to strengthen ties , regional clout",
-   "url": "https://timesofindia.indiatimes.com/world/china/kim-meets-xi-in-beijing-as-china-and-north-korea-seek-to-strengthen-ties-and-regional-clout/articleshow/136324610.cms",
-   "domain": "timesofindia.indiatimes.com",
-   "language": "English",
-   "country": null,
-   "date": "2026-12-01"
-  },
-  {
-   "title": "China rolls out red carpet for Kim Jong Un state visit as North Korea cements its status as a nuclear power",
-   "url": "https://www.cbsnews.com/news/china-kim-jong-un-state-visit-xi-jinping-north-korea-nuclear-power-status/",
-   "domain": "cbsnews.com",
-   "language": "English",
-   "country": null,
-   "date": "2026-12-01"
-  },
-  {
-   "title": "North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China",
-   "url": "https://www.wxii12.com/article/kim-jong-un-beijing-first-state-visit-china-2026/74573538",
-   "domain": "wxii12.com",
-   "language": "English",
-   "country": null,
-   "date": "2026-12-01"
-  },
-  {
-   "title": "Nordkorea : Was macht Kim in Peking ? Hintergründe einer überraschenden Reise",
-   "url": "https://www.stuttgarter-zeitung.de/politik/nordkorea-was-macht-kim-in-peking-hintergruende-einer-ueberraschenden-reise-79803817.html",
-   "domain": "stuttgarter-zeitung.de",
-   "language": "German",
-   "country": null,
-   "date": "2026-12-01"
-  },
-  {
-   "title": "North Korea Kim Jong Un arrives in Beijing for first state visit to China ; set to meet Xi Jinping | Indiablooms",
-   "url": "https://www.indiablooms.com/world/north-koreas-kim-jong-un-arrives-in-beijing-for-first-state-visit-to-china-set-to-meet-xi-jinping/details",
-   "domain": "indiablooms.com",
-   "language": "English",
-   "country": null,
-   "date": "2026-12-01"
-  },
-  {
-   "title": "Karš Ukrainā fotogrāfu acīm . 2026 . gada 30 . novembris",
-   "url": "https://www.lsm.lv/raksts/zinas/arzemes/01.12.2026-kars-ukraina-fotografu-acim-2026-gada-30-novembris.a674151/",
-   "domain": "lsm.lv",
-   "language": "Latvian",
-   "country": null,
-   "date": "2026-12-01"
-  },
-  {
-   "title": "Ukrainā brīdina par iespējamo Krievijas uzbrukumu Kijivas tiltiem",
-   "url": "https://www.lsm.lv/raksts/zinas/arzemes/01.12.2026-ukraina-bridina-par-iespejamo-krievijas-uzbrukumu-kijivas-tiltiem.a674172/",
-   "domain": "lsm.lv",
-   "language": "Latvian",
-   "country": null,
-   "date": "2026-12-01"
-  },
-  {
-   "title": "三戰比想像中更靠近 ？《 紐時 》： 台海衝突恐把全世界捲入戰爭 - 國際",
-   "url": "https://www.chinatimes.com/realtimenews/20261201004018-260408",
-   "domain": "chinatimes.com",
-   "language": "Chinese",
-   "country": null,
-   "date": "2026-12-01"
-  },
-  {
-   "title": "North Korean leader Kim Jong Un departs by  private train  for China visit on Xi Jinping invitation",
-   "url": "https://news.webindia123.com/news/Articles/World/20261201/4526686.html",
-   "domain": "news.webindia123.com",
-   "language": "English",
-   "country": null,
-   "date": "2026-12-01"
-  },
-  {
-   "title": "NYT  3차대전 더 가까워지나 … 약육강식 국제질서속 얽히는 전선",
-   "url": "https://www.koreatimes.com/article/11633371",
-   "domain": "koreatimes.com",
-   "language": "Korean",
-   "country": null,
-   "date": "2026-11-30"
-  },
-  {
-   "title": "Kim Jong Un im Panzerzug : Das steckt hinter der Reise nach China",
-   "url": "https://www.hna.de/politik/kim-jong-un-im-panzerzug-das-steckt-hinter-der-reise-nach-china-zr-94616847.html",
-   "domain": "hna.de",
-   "language": "German",
-   "country": null,
-   "date": "2026-12-01"
-  }
- ]
+ "articles": []
 }

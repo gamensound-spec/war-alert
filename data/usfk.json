@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T03:35+09:00",
+ "generated_at": "2026-12-04T07:24+09:00",
  "source": "google-news-rss",
  "config": {
   "groups": {
@@ -56,25 +56,25 @@
  "watch": [],
  "groups": {
   "evac": {
-   "hits_24h": 0,
-   "hits_7d": 0,
+   "hits_24h": 1,
+   "hits_7d": 1,
    "training_7d": 0,
-   "sources_24h": 0,
-   "date": "2026-12-03",
-   "base_n": 21,
-   "median": 0,
+   "sources_24h": 1,
+   "date": "2026-12-04",
+   "base_n": 22,
+   "median": 0.0,
    "z": null,
    "status": "normal",
-   "note": "평소 0건 대비 0건 · MAD 0"
+   "note": "평소 0건 대비 1건 · MAD 0"
   },
   "readiness": {
    "hits_24h": 0,
    "hits_7d": 0,
    "training_7d": 0,
    "sources_24h": 0,
-   "date": "2026-12-03",
-   "base_n": 21,
-   "median": 0,
+   "date": "2026-12-04",
+   "base_n": 22,
+   "median": 0.0,
    "z": null,
    "status": "muted",
    "note": "평소 0건 대비 0건 · MAD 0"
@@ -84,13 +84,20 @@
    "hits_7d": 0,
    "training_7d": 0,
    "sources_24h": 0,
-   "date": "2026-12-03",
-   "base_n": 23,
-   "median": 0,
+   "date": "2026-12-04",
+   "base_n": 24,
+   "median": 0.0,
    "z": null,
    "status": "muted",
    "note": "평소 0건 대비 0건 · MAD 0"
   }
  },
- "headlines": []
+ "headlines": [
+  {
+   "title": "한동훈, 외교부 차관에 “주한미군철수 우려 없다고 하셨죠?” [현장영상] - 채널A",
+   "source": "채널A",
+   "date": "2026-12-03T14:02:00+09:00",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBrSjhMOURDa3NLZ012V0xxTlRlZ2xXbldhbXBMbUhkcDVxak93aWE5Ti1yNmYxR25JQzNMVnRVM25aUmJDZG9SYjE1akFGMnItbGVOTVRRa0RpR3JxaWM3S2xjRdIBY0FVX3lxTFBrSjhMOURDa3NLZ012V0xxTlRlZ2xXbldhbXBMbUhkcDVxak93aWE5Ti1yNmYxR25JQzNMVnRVM25aUmJDZG9SYjE1akFGMnItbGVOTVRRa0RpR3JxaWM3S2xjRQ?oc=5"
+  }
+ ]
 }
