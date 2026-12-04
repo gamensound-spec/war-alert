@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T07:24+09:00",
+ "generated_at": "2026-12-04T20:46+09:00",
  "source": "gdelt-doc",
  "query": "(\"north korea\" OR \"korean peninsula\") (war OR missile OR attack OR invasion OR evacuation OR troops)",
  "config": {
@@ -10,35 +10,24 @@
   "ratio_alert": 2.0
  },
  "alerts": [],
- "watch": [
-  "기사량 증가: 평소의 2.4배 (z +2.5)"
- ],
+ "watch": [],
  "latest": {
-  "date": "2026-11-30",
-  "share": 27.816,
-  "count": 92,
-  "tone": 0.6378,
+  "date": "2026-12-02",
+  "share": 12.761,
+  "count": 31,
+  "tone": null,
   "base_n": 28,
-  "median": 11.627,
-  "ratio": 2.39,
-  "z": 2.5
+  "median": 12.199,
+  "ratio": 1.05,
+  "z": 0.09
  },
  "series": [
-  {
-   "date": "2026-09-05",
-   "count": 43,
-   "total": 102774,
-   "share": 4.184,
-   "tone": -2.1451,
-   "source": "gdelt-doc",
-   "partial": false
-  },
   {
    "date": "2026-09-06",
    "count": 42,
    "total": 98645,
    "share": 4.258,
-   "tone": -4.0756,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -47,7 +36,7 @@
    "count": 246,
    "total": 118079,
    "share": 20.834,
-   "tone": -1.5563,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -56,7 +45,7 @@
    "count": 114,
    "total": 77318,
    "share": 14.744,
-   "tone": -0.6972,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -65,7 +54,7 @@
    "count": 127,
    "total": 158938,
    "share": 7.991,
-   "tone": -2.0538,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -74,7 +63,7 @@
    "count": 125,
    "total": 155062,
    "share": 8.061,
-   "tone": -1.163,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -83,7 +72,7 @@
    "count": 118,
    "total": 154253,
    "share": 7.65,
-   "tone": -2.4763,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -92,7 +81,7 @@
    "count": 195,
    "total": 120863,
    "share": 16.134,
-   "tone": -2.0004,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -101,7 +90,7 @@
    "count": 20,
    "total": 29203,
    "share": 6.849,
-   "tone": -1.2516,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -110,7 +99,7 @@
    "count": 292,
    "total": 105485,
    "share": 27.682,
-   "tone": -2.3591,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -119,7 +108,7 @@
    "count": 175,
    "total": 108510,
    "share": 16.128,
-   "tone": -3.226,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -128,7 +117,7 @@
    "count": 184,
    "total": 105779,
    "share": 17.395,
-   "tone": -1.401,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -137,7 +126,7 @@
    "count": 319,
    "total": 149817,
    "share": 21.293,
-   "tone": -1.9387,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -146,7 +135,7 @@
    "count": 322,
    "total": 155942,
    "share": 20.649,
-   "tone": -2.3174,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -155,7 +144,7 @@
    "count": 150,
    "total": 58811,
    "share": 25.505,
-   "tone": -1.4612,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -164,7 +153,7 @@
    "count": 88,
    "total": 77392,
    "share": 11.371,
-   "tone": -3.1422,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -173,7 +162,7 @@
    "count": 272,
    "total": 121105,
    "share": 22.46,
-   "tone": -3.5538,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -182,7 +171,7 @@
    "count": 602,
    "total": 134919,
    "share": 44.619,
-   "tone": -4.02,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -191,7 +180,7 @@
    "count": 193,
    "total": 111356,
    "share": 17.332,
-   "tone": -2.9385,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -200,7 +189,7 @@
    "count": 168,
    "total": 174731,
    "share": 9.615,
-   "tone": -2.6307,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -209,7 +198,7 @@
    "count": 136,
    "total": 61712,
    "share": 22.038,
-   "tone": -3.4042,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -218,7 +207,7 @@
    "count": 2,
    "total": 3958,
    "share": 5.053,
-   "tone": -1.7031,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": true
   },
@@ -227,7 +216,7 @@
    "count": 1,
    "total": 678,
    "share": 14.749,
-   "tone": -2.8986,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": true
   },
@@ -236,7 +225,7 @@
    "count": 6,
    "total": 1836,
    "share": 32.68,
-   "tone": -1.2957,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": true
   },
@@ -245,7 +234,7 @@
    "count": 92,
    "total": 95273,
    "share": 9.656,
-   "tone": -1.76,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -254,7 +243,7 @@
    "count": 104,
    "total": 150288,
    "share": 6.92,
-   "tone": -1.9895,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -263,7 +252,7 @@
    "count": 93,
    "total": 94046,
    "share": 9.889,
-   "tone": -2.0199,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -272,7 +261,7 @@
    "count": 40,
    "total": 76163,
    "share": 5.252,
-   "tone": -1.7025,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -281,7 +270,7 @@
    "count": 138,
    "total": 146057,
    "share": 9.448,
-   "tone": -3.2167,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -290,7 +279,7 @@
    "count": 248,
    "total": 156425,
    "share": 15.854,
-   "tone": -3.4316,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -299,7 +288,7 @@
    "count": 190,
    "total": 166970,
    "share": 11.379,
-   "tone": -3.5409,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -308,7 +297,7 @@
    "count": 147,
    "total": 123805,
    "share": 11.874,
-   "tone": -4.3495,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -317,7 +306,7 @@
    "count": 114,
    "total": 69302,
    "share": 16.45,
-   "tone": -2.786,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -326,7 +315,7 @@
    "count": 244,
    "total": 77623,
    "share": 31.434,
-   "tone": -0.6895,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -335,7 +324,7 @@
    "count": 66,
    "total": 31912,
    "share": 20.682,
-   "tone": -1.1035,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -344,7 +333,7 @@
    "count": 6,
    "total": 4483,
    "share": 13.384,
-   "tone": -2.8178,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": true
   },
@@ -353,7 +342,7 @@
    "count": 4,
    "total": 2218,
    "share": 18.034,
-   "tone": -3.0834,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": true
   },
@@ -362,7 +351,7 @@
    "count": 12,
    "total": 5672,
    "share": 21.157,
-   "tone": -3.058,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": true
   },
@@ -371,7 +360,7 @@
    "count": 10,
    "total": 2220,
    "share": 45.045,
-   "tone": -5.1021,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": true
   },
@@ -380,7 +369,7 @@
    "count": 7,
    "total": 7479,
    "share": 9.36,
-   "tone": -4.1554,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": true
   },
@@ -389,7 +378,7 @@
    "count": 44,
    "total": 55749,
    "share": 7.893,
-   "tone": -2.9597,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -398,7 +387,7 @@
    "count": 46,
    "total": 29862,
    "share": 15.404,
-   "tone": -2.0514,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -407,7 +396,7 @@
    "count": 18,
    "total": 28220,
    "share": 6.378,
-   "tone": -2.9068,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -416,7 +405,7 @@
    "count": 18,
    "total": 13394,
    "share": 13.439,
-   "tone": -1.1308,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": true
   },
@@ -425,7 +414,7 @@
    "count": 34,
    "total": 27148,
    "share": 12.524,
-   "tone": -2.6507,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -434,7 +423,7 @@
    "count": 20,
    "total": 21325,
    "share": 9.379,
-   "tone": -2.763,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": true
   },
@@ -443,7 +432,7 @@
    "count": 39,
    "total": 21707,
    "share": 17.967,
-   "tone": -3.2425,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": true
   },
@@ -452,7 +441,7 @@
    "count": 6,
    "total": 5213,
    "share": 11.51,
-   "tone": -2.7208,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": true
   },
@@ -461,7 +450,7 @@
    "count": 5,
    "total": 3545,
    "share": 14.104,
-   "tone": -3.7387,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": true
   },
@@ -470,7 +459,7 @@
    "count": 0,
    "total": 1819,
    "share": 0.0,
-   "tone": 0,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": true
   },
@@ -479,7 +468,7 @@
    "count": 3,
    "total": 2280,
    "share": 13.158,
-   "tone": -3.3985,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": true
   },
@@ -488,7 +477,7 @@
    "count": 6,
    "total": 3083,
    "share": 19.462,
-   "tone": -1.6417,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": true
   },
@@ -497,7 +486,7 @@
    "count": 8,
    "total": 7959,
    "share": 10.052,
-   "tone": -2.6567,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": true
   },
@@ -506,7 +495,7 @@
    "count": 24,
    "total": 29934,
    "share": 8.018,
-   "tone": -0.7901,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -515,7 +504,7 @@
    "count": 5,
    "total": 15238,
    "share": 3.281,
-   "tone": -1.9237,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": true
   },
@@ -524,7 +513,7 @@
    "count": 26,
    "total": 17835,
    "share": 14.578,
-   "tone": -1.3409,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": true
   },
@@ -533,7 +522,7 @@
    "count": 12,
    "total": 8004,
    "share": 14.993,
-   "tone": -2.8245,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": true
   },
@@ -542,7 +531,7 @@
    "count": 89,
    "total": 53231,
    "share": 16.72,
-   "tone": -4.0741,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -551,7 +540,7 @@
    "count": 35,
    "total": 40220,
    "share": 8.702,
-   "tone": -2.9606,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -560,7 +549,7 @@
    "count": 140,
    "total": 43436,
    "share": 32.231,
-   "tone": -2.7639,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -569,7 +558,7 @@
    "count": 66,
    "total": 27412,
    "share": 24.077,
-   "tone": -4.2902,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -578,7 +567,7 @@
    "count": 62,
    "total": 69718,
    "share": 8.893,
-   "tone": -2.61,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -587,7 +576,7 @@
    "count": 49,
    "total": 68796,
    "share": 7.123,
-   "tone": -2.6768,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -596,7 +585,7 @@
    "count": 92,
    "total": 33075,
    "share": 27.816,
-   "tone": 0.6378,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": false
   },
@@ -605,7 +594,7 @@
    "count": 68,
    "total": 20209,
    "share": 33.648,
-   "tone": 0.8188,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": true
   },
@@ -614,19 +603,125 @@
    "count": 31,
    "total": 24292,
    "share": 12.761,
-   "tone": 1.3621,
+   "tone": null,
+   "source": "gdelt-doc",
+   "partial": false
+  },
+  {
+   "date": "2026-12-03",
+   "count": 10,
+   "total": 13525,
+   "share": 7.394,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": true
   },
   {
-   "date": "2026-12-03",
-   "count": 9,
-   "total": 11566,
-   "share": 7.781,
-   "tone": 0.9124,
+   "date": "2026-12-04",
+   "count": 15,
+   "total": 12303,
+   "share": 12.192,
+   "tone": null,
    "source": "gdelt-doc",
    "partial": true
   }
  ],
- "articles": []
+ "articles": [
+  {
+   "title": "Кім Чен Ин у Пекіні : перший державний візит за 44 роки",
+   "url": "https://www.ukrinform.ua/rubric-world/4191635-kim-cen-in-u-pekini-persij-derzavnij-vizit-za-44-roki.html",
+   "domain": "ukrinform.ua",
+   "language": "Ukrainian",
+   "country": "Ukraine",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Baklava , Tofu , Taekwondo : Das neue immaterielle Kulturerbe",
+   "url": "https://www.noz.de/deutschland-welt/kultur/artikel/baklava-tofu-taekwondo-das-neue-immaterielle-kulturerbe-51847141",
+   "domain": "noz.de",
+   "language": "German",
+   "country": "Germany",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "China is positioning itself as the world mediator",
+   "url": "https://www.taipeitimes.com/News/editorials/archives/2026/12/04/2003868841",
+   "domain": "taipeitimes.com",
+   "language": "English",
+   "country": "Taiwan",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "USFK chief names China , Russia in defense planning",
+   "url": "https://www.koreaherald.com/article/10958474",
+   "domain": "koreaherald.com",
+   "language": "English",
+   "country": "South Korea",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Kim Jong Un pregătește o nouă armă strategică : primul submarin nuclear al Coreei de Nord , de 8 . 700 de tone , se apropie de finalizare",
+   "url": "https://adevarul.ro/stiri-externe/in-lume/kim-jong-un-pregateste-o-noua-arma-strategica-2576450.html",
+   "domain": "adevarul.ro",
+   "language": "Romanian",
+   "country": "Romania",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "中朝会談 、 分析急ぐ政府 米朝対話の行方注視 ： 時事ドットコム",
+   "url": "https://www.jiji.com/jc/article?k=2026120302479&g=pol",
+   "domain": "jiji.com",
+   "language": "Japanese",
+   "country": "Japan",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "DIA : la coque du premier sous - marin nucléaire nord - coréen en fin de construction",
+   "url": "https://world.kbs.co.kr/service/news_view.htm?lang=f&Seq_Code=97354",
+   "domain": "world.kbs.co.kr",
+   "language": "French",
+   "country": "South Korea",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Murphy Law : Putin is Tsar Vladimir II",
+   "url": "http://www.strategypage.com/%5Chtmw%5Chtmurph%5Carticles%5C20261122040034.aspx",
+   "domain": "strategypage.com",
+   "language": "English",
+   "country": "China",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "브런슨 사령관  中 · 러의 한반도 전쟁 개입 막는 방안 , 한미가 함께 논의",
+   "url": "https://www.newspim.com/news/view/20261203001431",
+   "domain": "newspim.com",
+   "language": "Korean",
+   "country": "South Korea",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "10년 간 뚜벅뚜벅  통일걷기 … 이인영  통일도 창조적 접근 필요  [ 주간 여의도 Who ?]",
+   "url": "https://seoul.co.kr:443/news/politics/2026/12/04/20261204500121",
+   "domain": "seoul.co.kr",
+   "language": "Korean",
+   "country": "South Korea",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "日언론  한일 , 1월초 日후쿠이 온천마을서 정상회담 조율중",
+   "url": "https://www.koreatimes.com/article/11633901",
+   "domain": "koreatimes.com",
+   "language": "Korean",
+   "country": "South Korea",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "НАТО думает задействовать пятую статью в случае масштабной кибератаки",
+   "url": "https://vesti.az/v-mire/nato-dumaet-zadeistvovat-piatuiu-statiu-v-slucae-masstabnoi-kiberataki-632721",
+   "domain": "vesti.az",
+   "language": "Russian",
+   "country": "Azerbaijan",
+   "date": "2026-12-04"
+  }
+ ]
 }

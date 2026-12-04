@@ -1,33 +1,31 @@
 {
- "generated_at": "2026-12-04T07:24+09:00",
+ "generated_at": "2026-12-04T20:46+09:00",
  "source": "opensky-anonymous",
- "status": "watch",
+ "status": "normal",
  "alerts": [],
- "watch": [
-  "한반도 상공 항공기 감소 (z +4.14)"
- ],
+ "watch": [],
  "latest": {
-  "airborne": 58,
-  "total_states": 63,
+  "airborne": 92,
+  "total_states": 95,
   "top_countries": [
    {
     "country": "Republic of Korea",
-    "count": 39
-   },
-   {
-    "country": "United States",
-    "count": 6
+    "count": 61
    },
    {
     "country": "Japan",
-    "count": 4
+    "count": 17
+   },
+   {
+    "country": "China",
+    "count": 7
    }
   ],
   "date": "2026-12-04",
   "base_n": 24,
   "median": 104.0,
-  "z": 4.136876658123118,
-  "status": "watch"
+  "z": 1.0791852151625525,
+  "status": "normal"
  },
  "series": [
   {
@@ -152,8 +150,8 @@
   },
   {
    "date": "2026-12-04",
-   "airborne": 58,
-   "total_states": 63
+   "airborne": 92,
+   "total_states": 95
   }
  ],
  "config": {

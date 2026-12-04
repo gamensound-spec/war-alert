@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T07:24+09:00",
+ "generated_at": "2026-12-04T20:46+09:00",
  "source": [
   "wikimedia-pageviews",
   "google-trends-kr-rss"
@@ -28,36 +28,28 @@
   "method": "daily counts vs preceding 28 calendar days; median/MAD * 1.4826",
   "trends_hits": "matching item titles and news titles; one hit per matching title"
  },
- "status": "normal",
+ "status": "watch",
  "alerts": [],
- "watch": [],
+ "watch": [
+  "한국 인기 검색어 관심도 증가"
+ ],
  "wiki": {
   "status": "normal",
   "latest": {
-   "date": "2026-12-02",
-   "total": 31733,
+   "date": "2026-12-03",
+   "total": 26872,
    "documents": {
-    "North_Korea": 7748,
-    "Korean_War": 9840,
-    "Korean_Demilitarized_Zone": 980,
-    "Kim_Jong_Un": 13165
+    "North_Korea": 7074,
+    "Korean_War": 7882,
+    "Korean_Demilitarized_Zone": 901,
+    "Kim_Jong_Un": 11015
    },
    "base_n": 28,
    "median": 23336.0,
-   "z": 1.8778842530918334,
+   "z": 0.7075049912516288,
    "status": "normal"
   },
   "series": [
-   {
-    "date": "2026-10-04",
-    "total": 18169,
-    "documents": {
-     "North_Korea": 6509,
-     "Korean_War": 4968,
-     "Korean_Demilitarized_Zone": 1038,
-     "Kim_Jong_Un": 5654
-    }
-   },
    {
     "date": "2026-10-05",
     "total": 18066,
@@ -647,20 +639,34 @@
      "Korean_Demilitarized_Zone": 980,
      "Kim_Jong_Un": 13165
     }
+   },
+   {
+    "date": "2026-12-03",
+    "total": 26872,
+    "documents": {
+     "North_Korea": 7074,
+     "Korean_War": 7882,
+     "Korean_Demilitarized_Zone": 901,
+     "Kim_Jong_Un": 11015
+    }
    }
   ],
   "missing_articles": []
  },
  "trends": {
-  "hits": 0,
+  "hits": 3,
   "items": 10,
-  "titles": [],
+  "titles": [
+   "\"한화 이글스 핵심으로 우뚝 선 이도윤·문현빈, 북일고 50주년 잔치 빛낸다\"",
+   "조희대 탄핵",
+   "전국법원장회의 \"부당한 탄핵 단호히 반대\" 이례적 강경입장"
+  ],
   "date": "2026-12-04",
   "samples": 25,
   "base_n": 24,
   "median": 0.0,
   "z": null,
-  "status": "normal",
-  "note": "평소 0건 대비 0건 · MAD 0"
+  "status": "watch",
+  "note": "평소 0건 대비 3건 · MAD 0"
  }
 }
