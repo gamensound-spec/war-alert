@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T20:46+09:00",
+ "generated_at": "2026-12-05T13:48+09:00",
  "source": [
   "wikimedia-pageviews",
   "google-trends-kr-rss"
@@ -28,38 +28,26 @@
   "method": "daily counts vs preceding 28 calendar days; median/MAD * 1.4826",
   "trends_hits": "matching item titles and news titles; one hit per matching title"
  },
- "status": "watch",
+ "status": "normal",
  "alerts": [],
- "watch": [
-  "한국 인기 검색어 관심도 증가"
- ],
+ "watch": [],
  "wiki": {
   "status": "normal",
   "latest": {
-   "date": "2026-12-03",
-   "total": 26872,
+   "date": "2026-12-04",
+   "total": 22493,
    "documents": {
-    "North_Korea": 7074,
-    "Korean_War": 7882,
-    "Korean_Demilitarized_Zone": 901,
-    "Kim_Jong_Un": 11015
+    "North_Korea": 6579,
+    "Korean_War": 6304,
+    "Korean_Demilitarized_Zone": 889,
+    "Kim_Jong_Un": 8721
    },
    "base_n": 28,
    "median": 23336.0,
-   "z": 0.7075049912516288,
+   "z": -0.1645956608014965,
    "status": "normal"
   },
   "series": [
-   {
-    "date": "2026-10-05",
-    "total": 18066,
-    "documents": {
-     "North_Korea": 6375,
-     "Korean_War": 5560,
-     "Korean_Demilitarized_Zone": 1012,
-     "Kim_Jong_Un": 5119
-    }
-   },
    {
     "date": "2026-10-06",
     "total": 17022,
@@ -649,24 +637,32 @@
      "Korean_Demilitarized_Zone": 901,
      "Kim_Jong_Un": 11015
     }
+   },
+   {
+    "date": "2026-12-04",
+    "total": 22493,
+    "documents": {
+     "North_Korea": 6579,
+     "Korean_War": 6304,
+     "Korean_Demilitarized_Zone": 889,
+     "Kim_Jong_Un": 8721
+    }
    }
   ],
   "missing_articles": []
  },
  "trends": {
-  "hits": 3,
+  "hits": 1,
   "items": 10,
   "titles": [
-   "\"한화 이글스 핵심으로 우뚝 선 이도윤·문현빈, 북일고 50주년 잔치 빛낸다\"",
-   "조희대 탄핵",
-   "전국법원장회의 \"부당한 탄핵 단호히 반대\" 이례적 강경입장"
+   "총리실, 결핵협회 모금행사 동참…결핵퇴치 역할 당부"
   ],
-  "date": "2026-12-04",
-  "samples": 25,
-  "base_n": 24,
-  "median": 0.0,
+  "date": "2026-12-05",
+  "samples": 26,
+  "base_n": 25,
+  "median": 0,
   "z": null,
-  "status": "watch",
-  "note": "평소 0건 대비 3건 · MAD 0"
+  "status": "normal",
+  "note": "평소 0건 대비 1건 · MAD 0"
  }
 }
