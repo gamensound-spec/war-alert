@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T13:48+09:00",
+ "generated_at": "2026-12-06T13:22+09:00",
  "source": "google-news-rss",
  "config": {
   "groups": {
@@ -57,12 +57,12 @@
  "groups": {
   "evac": {
    "hits_24h": 0,
-   "hits_7d": 1,
+   "hits_7d": 2,
    "training_7d": 0,
    "sources_24h": 0,
-   "date": "2026-12-05",
-   "base_n": 23,
-   "median": 0,
+   "date": "2026-12-06",
+   "base_n": 24,
+   "median": 0.0,
    "z": null,
    "status": "normal",
    "note": "평소 0건 대비 0건 · MAD 0"
@@ -72,9 +72,9 @@
    "hits_7d": 0,
    "training_7d": 0,
    "sources_24h": 0,
-   "date": "2026-12-05",
-   "base_n": 23,
-   "median": 0,
+   "date": "2026-12-06",
+   "base_n": 24,
+   "median": 0.0,
    "z": null,
    "status": "muted",
    "note": "평소 0건 대비 0건 · MAD 0"
@@ -84,15 +84,21 @@
    "hits_7d": 0,
    "training_7d": 0,
    "sources_24h": 0,
-   "date": "2026-12-05",
-   "base_n": 25,
-   "median": 0,
+   "date": "2026-12-06",
+   "base_n": 26,
+   "median": 0.0,
    "z": null,
    "status": "muted",
    "note": "평소 0건 대비 0건 · MAD 0"
   }
  },
  "headlines": [
+  {
+   "title": "美전문가들 '전작권 전환, 트럼프엔 주한미군 철수 수단' - 뉴스통",
+   "source": "뉴스통",
+   "date": "2026-12-05T05:48:43+09:00",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeUN1SjN5WklBSEhzQURBRUVZakQzaTZrbFpycHpodFJFUnoxTmhxSmZjSXVOQ0NUaGJES3hSY2tCQkQySzRGcHJfM0owVEZScEFLeFJDbm51Zl9NVVhJR3hZUzBaNTFJeUVMRWY4blZFVFBjeVpJWTMxQ1B5dlpwUlNVOGo3UnYzblBXdkFyWG5UeWRFYV8wdy10MExkdENNREhLR0k1VXdtbnZoNFRPN0hWRQ?oc=5"
+  },
   {
    "title": "한동훈, 외교부 차관에 “주한미군철수 우려 없다고 하셨죠?” [현장영상] - 채널A",
    "source": "채널A",
