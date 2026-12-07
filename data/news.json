@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T13:22+09:00",
+ "generated_at": "2026-12-07T13:42+09:00",
  "source": "gdelt-gkg",
  "query": "(\"north korea\" OR \"korean peninsula\") (war OR missile OR attack OR invasion OR evacuation OR troops)",
  "config": {
@@ -453,16 +453,16 @@
    "share": 0.162,
    "source": "gdelt-gkg",
    "partial": false
+  },
+  {
+   "date": "2026-12-06",
+   "count": 0,
+   "total": 48645,
+   "tone": null,
+   "share": 0.0,
+   "source": "gdelt-gkg",
+   "partial": true
   }
  ],
- "articles": [
-  {
-   "title": "North korea moves closer to fielding nuclear powered submarine report — sputnikglobe.com",
-   "url": "https://sputnikglobe.com/20261205/north-korea-moves-closer-to-fielding-nuclear-powered-submarine---report-1125191596.html",
-   "domain": "sputnikglobe.com",
-   "language": "English",
-   "country": null,
-   "date": "2026-12-05"
-  }
- ]
+ "articles": []
 }
