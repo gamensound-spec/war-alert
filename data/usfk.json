@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T13:42+09:00",
+ "generated_at": "2026-12-08T17:38+09:00",
  "source": "google-news-rss",
  "config": {
   "groups": {
@@ -51,28 +51,30 @@
   "group_delay_seconds": 2,
   "method": "group hits_24h vs preceding 28 calendar days of same group hits_24h; median/MAD * 1.4826"
  },
- "status": "muted",
+ "status": "watch",
  "alerts": [],
- "watch": [],
+ "watch": [
+  "비전투원 후송 관련 공개 보도 증가 (24시간 14건)"
+ ],
  "groups": {
   "evac": {
-   "hits_24h": 0,
-   "hits_7d": 2,
+   "hits_24h": 14,
+   "hits_7d": 16,
    "training_7d": 0,
-   "sources_24h": 0,
-   "date": "2026-12-07",
+   "sources_24h": 12,
+   "date": "2026-12-08",
    "base_n": 25,
    "median": 0,
    "z": null,
-   "status": "normal",
-   "note": "평소 0건 대비 0건 · MAD 0"
+   "status": "watch",
+   "note": "평소 0건 대비 14건 · MAD 0"
   },
   "readiness": {
    "hits_24h": 0,
    "hits_7d": 0,
    "training_7d": 0,
    "sources_24h": 0,
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "base_n": 25,
    "median": 0,
    "z": null,
@@ -84,7 +86,7 @@
    "hits_7d": 0,
    "training_7d": 0,
    "sources_24h": 0,
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "base_n": 27,
    "median": 0,
    "z": null,
@@ -94,16 +96,52 @@
  },
  "headlines": [
   {
-   "title": "美전문가들 '전작권 전환, 트럼프엔 주한미군 철수 수단' - 뉴스통",
-   "source": "뉴스통",
-   "date": "2026-12-05T05:48:43+09:00",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeUN1SjN5WklBSEhzQURBRUVZakQzaTZrbFpycHpodFJFUnoxTmhxSmZjSXVOQ0NUaGJES3hSY2tCQkQySzRGcHJfM0owVEZScEFLeFJDbm51Zl9NVVhJR3hZUzBaNTFJeUVMRWY4blZFVFBjeVpJWTMxQ1B5dlpwUlNVOGo3UnYzblBXdkFyWG5UeWRFYV8wdy10MExkdENNREhLR0k1VXdtbnZoNFRPN0hWRQ?oc=5"
+   "title": "트럼프 \"셧다운 땐 한국·일본도 영향\"… 美 국방부 '미군 철수' 초안 작성 - 한국일보",
+   "source": "한국일보",
+   "date": "2026-12-08T16:48:00+09:00",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FdTA0YkdBVU1SVW5VazRlS082dWtrWW45eGluV2dfcndCdkNWd096OFJ2R0cxTk12dkp2WmZlc1AyMk9EQlVITV9MeU1HQnhOQTBEZ09rck1WN1RxaHJDWEFNaGRoVHR2TzU5MmhB0gFzQVVfeXFMT2xWd09lWmFiRXVtRXd5S0FVMkUtM3RvSEdwNS1CVmFLallxOVdWUWNPV0pCdmZNdC1wSHdfZVlWTlA3V0d3XzlpdGFjVXMyR3lZMEQ4NWNMSU8yLW1yeDBibDlsalVaSERLTkZ0TmJLeXEybw?oc=5"
   },
   {
-   "title": "한동훈, 외교부 차관에 “주한미군철수 우려 없다고 하셨죠?” [현장영상] - 채널A",
-   "source": "채널A",
-   "date": "2026-12-03T14:02:00+09:00",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tYXZQQTlmdk9XQ3ExQ0UxdTNCZXBYOGZZX0RKOE1VSWY0MlpCVjRra2tXc2NtblplanRGVWl4VXJ6LVVPU0tDRFhOa1VrZXVSTXAtQkhZY016UWYtM2fSAWNBVV95cUxQa0o4TDlEQ2tzS2dNdldMcU5UZWdsV25XYW1wTG1IZHA1cWpPd2lhOU4tcjZmMUduSUMzTFZ0VTNuWlJiQ2RvUmIxNWpBRjJyLWxlTk1UUWtEaUdycWljN0tsY0U?oc=5"
+   "title": "트럼프, 셧다운 협상에 동맹 안보까지…해외 미군 철수 경고 - OBC 뉴스",
+   "source": "OBC 뉴스",
+   "date": "2026-12-08T15:18:15+09:00",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lQmVyNEFMQ01XWHNnUFF2OEE3Yk1kalB1bEFqRVJFX3NLYXUtWGpxOFptTVNaVGlnRWZKbTBsU19KdXF3RnFiM0tHN2VucC1FdFFhREFDZkFCZ3lpVTdWeVpUQkNSOXY3RkE?oc=5"
+  },
+  {
+   "title": "\"美국방, 셧다운 틈타 우크라 지원 끊고 유럽 미군 철수 추진\" - 데일리안",
+   "source": "데일리안",
+   "date": "2026-12-08T13:21:00+09:00",
+   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNb3d3Ym1jNmMtWGdtc3VCd3p2NTRmRjFubkF1WmZsQ3VFU2FWcVQ4dThMS3Y3dmlLOTFIS0tDUTRlaHZRNzVTZ045clFJN0JJaFRzSWh5d0tOMVBoUk1jNUJEcVBBU1daNFZsMmxscjliWGJFdGQ0RDVXTWRUR0FWSm1JRWljTmhtdDQzZk02QnZQLVljZ1BBTG9uSmVhN0h2R0NLM01JaHVMMTRRTGZtY2w1RHM0M1lmbC1NYWZUX0pmajJQQllTYXBiaGZnTlJqcFpvNldxT1FaRDd4SW5sN1o5SXpIcGZpRU5NcFlPNkFKbTJ5SUpOS3JSX3FQQzlYcHg5MElIQjB1c1FJUERPS0MyYnZWRHox?oc=5"
+  },
+  {
+   "title": "미국 셧다운 주한미군 철수 가능성은? 트럼프 발언과 2만8500명 주둔 병력 확인하세요 > 뉴스 - 진해신문",
+   "source": "진해신문",
+   "date": "2026-12-08T12:28:00+09:00",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1tNUp3RFZ1Q3NadWZ4aUlZQzNEcnpZbFVYaFp3c3djcm1vbGhsRDM0MEdnMEtDU1NkMWNNVTJYQWF5dml4V0stVjhrSnlEVFhmbEtybnI2N3pWT1dDSUpyZW5xWktmcktjMGZMTUlWVkJZNHkwUkx0bXUtV1A?oc=5"
+  },
+  {
+   "title": "트럼프 \"셧다운 땐 아시아·유럽서 미군 철수\"…주한미군도 불똥 튀나 - 데일리안",
+   "source": "데일리안",
+   "date": "2026-12-08T12:15:00+09:00",
+   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxORWFYVkNEU0dvcXUwblFDRlZ0NXZvazlXS2JXZE9sQTNiZC1JZjU3Vk1oaGlXWURSdEtnWUhhYjZkY3ZVLUNUeHZfU2hsbjhPR3Z6dDU3Z0NRQUlTZVFOVVpkWGtoYzhlZmRBZUlTbkxnQnFtOFdULUFaaGVaS1JwRXgya0xsb2dodFFOX19FTDBybTc2cTZaN1pTT2dMQXl6bklzSlJnd09qNDZxWFc4SkV1eHJFa2NqYW40UC1IRDNDUkNOdGVzMG9qOEpxZE5kSVN4N2Yyb3dNRVJlb2lfOHRrMURrWHFDTXIxbVA1OG5zUWFuYmdUNnVOSF9iN0diN1U2MnozVEtqUjFXMDZnVm5HZW5TQjQ?oc=5"
+  },
+  {
+   "title": "트럼프 \"셧다운 땐 유럽·아시아 미군 철수\"…美국방부, 준비 착수 - 독립신문",
+   "source": "독립신문",
+   "date": "2026-12-08T12:08:12+09:00",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFdVc4MnZxREQzRXl3WEQzeXJiT3laS1YzT3BqS0pTNXNzd2t5aXRYeFRDd1F0WjVja1VLS2kwMnh1bXdseDE5RG1wV1FtU2dlM0ZEakJhZGt2Ymw5dkhIUlNqS09BVVUxUlFF?oc=5"
+  },
+  {
+   "title": "김태형 “트럼프 ‘주한미군 철수 가능성’ 언급은 네오콘에 대한 경고” - 평화나무",
+   "source": "평화나무",
+   "date": "2026-12-08T10:58:13+09:00",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05RmVLWDBCTDkyZXlHRTU0Nll5XzBHWGxDbDgtcE9fVFl6YWg4RzVmNkNBQ1VxczhpU0dxV3VVS29kNWtPSXhrcmdFeTd5dURUUnVSTXZWRi1nNVN6QTg4T09uSjdROGRHZ1E?oc=5"
+  },
+  {
+   "title": "'해외미군 철수' 거론 트럼프 \"셧다운시 한국·일본도 영향\"(종합) - 연합뉴스",
+   "source": "연합뉴스",
+   "date": "2026-12-08T10:33:34+09:00",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QQ3BRN21vMmZkTGVtLXFGY2NzUGdzajU5cVd6T2UtREhWREpaZExkTVAyT2JjNWtxbnp3ckg3MzJFc1hxazlUZDNWdnF3UjhZemlWMnVjX09FSV9IdHlpRtIBYEFVX3lxTE1QQ3BRN21vMmZkTGVtLXFGY2NzUGdzajU5cVd6T2UtREhWREpaZExkTVAyT2JjNWtxbnp3ckg3MzJFc1hxazlUZDNWdnF3UjhZemlWMnVjX09FSV9IdHlpRg?oc=5"
   }
  ]
 }

@@ -1,30 +1,30 @@
 {
- "generated_at": "2026-12-07T13:42+09:00",
+ "generated_at": "2026-12-08T17:38+09:00",
  "source": "opensky-anonymous",
  "status": "normal",
  "alerts": [],
  "watch": [],
  "latest": {
-  "airborne": 109,
-  "total_states": 119,
+  "airborne": 108,
+  "total_states": 113,
   "top_countries": [
    {
     "country": "Republic of Korea",
-    "count": 60
-   },
-   {
-    "country": "China",
-    "count": 19
+    "count": 71
    },
    {
     "country": "Japan",
-    "count": 14
+    "count": 16
+   },
+   {
+    "country": "China",
+    "count": 9
    }
   ],
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "base_n": 27,
   "median": 104,
-  "z": -0.42155672467287203,
+  "z": -0.385423291129483,
   "status": "normal"
  },
  "series": [
@@ -167,6 +167,11 @@
    "date": "2026-12-07",
    "airborne": 109,
    "total_states": 119
+  },
+  {
+   "date": "2026-12-08",
+   "airborne": 108,
+   "total_states": 113
   }
  ],
  "config": {
