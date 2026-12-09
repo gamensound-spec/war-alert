@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T17:38+09:00",
+ "generated_at": "2026-12-09T17:01+09:00",
  "source": [
   "wikimedia-pageviews",
   "google-trends-kr-rss"
@@ -34,30 +34,20 @@
  "wiki": {
   "status": "normal",
   "latest": {
-   "date": "2026-12-07",
-   "total": 18813,
+   "date": "2026-12-08",
+   "total": 18630,
    "documents": {
-    "North_Korea": 6030,
-    "Korean_War": 5288,
-    "Korean_Demilitarized_Zone": 866,
-    "Kim_Jong_Un": 6629
+    "North_Korea": 6173,
+    "Korean_War": 5180,
+    "Korean_Demilitarized_Zone": 875,
+    "Kim_Jong_Un": 6402
    },
    "base_n": 28,
-   "median": 22774.5,
-   "z": -0.7465758993200704,
+   "median": 22550.0,
+   "z": -0.7350580420206431,
    "status": "normal"
   },
   "series": [
-   {
-    "date": "2026-10-09",
-    "total": 15570,
-    "documents": {
-     "North_Korea": 5775,
-     "Korean_War": 4403,
-     "Korean_Demilitarized_Zone": 802,
-     "Kim_Jong_Un": 4590
-    }
-   },
    {
     "date": "2026-10-10",
     "total": 14604,
@@ -647,22 +637,30 @@
      "Korean_Demilitarized_Zone": 866,
      "Kim_Jong_Un": 6629
     }
+   },
+   {
+    "date": "2026-12-08",
+    "total": 18630,
+    "documents": {
+     "North_Korea": 6173,
+     "Korean_War": 5180,
+     "Korean_Demilitarized_Zone": 875,
+     "Kim_Jong_Un": 6402
+    }
    }
   ],
   "missing_articles": []
  },
  "trends": {
-  "hits": 1,
+  "hits": 0,
   "items": 10,
-  "titles": [
-   "중국에 로봇 군인, 로봇 호랑이 등장... 로봇 전쟁 시대 열릴까"
-  ],
-  "date": "2026-12-08",
-  "samples": 29,
+  "titles": [],
+  "date": "2026-12-09",
+  "samples": 30,
   "base_n": 27,
   "median": 0,
   "z": null,
   "status": "normal",
-  "note": "평소 0건 대비 1건 · MAD 0"
+  "note": "평소 0건 대비 0건 · MAD 0"
  }
 }

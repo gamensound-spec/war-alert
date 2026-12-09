@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T17:38+09:00",
+ "generated_at": "2026-12-09T17:01+09:00",
  "source": "gdelt-gkg",
  "query": "(\"north korea\" OR \"korean peninsula\") (war OR missile OR attack OR invasion OR evacuation OR troops)",
  "config": {
@@ -12,14 +12,14 @@
  "alerts": [],
  "watch": [],
  "latest": {
-  "date": "2026-12-07",
-  "share": 0.106,
-  "count": 1,
-  "tone": 0.0,
+  "date": "2026-12-08",
+  "share": 0.179,
+  "count": 2,
+  "tone": -1.79435683905358,
   "base_n": 28,
-  "median": 0.946,
-  "ratio": 0.11,
-  "z": -0.75
+  "median": 0.861,
+  "ratio": 0.21,
+  "z": -0.69
  },
  "series": [
   {
@@ -471,16 +471,33 @@
    "share": 0.106,
    "source": "gdelt-gkg",
    "partial": false
+  },
+  {
+   "date": "2026-12-08",
+   "count": 2,
+   "total": 111694,
+   "tone": -1.79435683905358,
+   "share": 0.179,
+   "source": "gdelt-gkg",
+   "partial": false
   }
  ],
  "articles": [
   {
-   "title": "North korea calls citizens crowdfund — aol.co.uk",
-   "url": "https://www.aol.co.uk/articles/north-korea-calls-citizens-crowdfund-055828000.html",
-   "domain": "www.aol.co.uk",
+   "title": "An axis without an alliance why russia china iran and north korea are closing ranks — dailyexcelsior.com",
+   "url": "https://www.dailyexcelsior.com/an-axis-without-an-alliance-why-russia-china-iran-and-north-korea-are-closing-ranks/",
+   "domain": "www.dailyexcelsior.com",
    "language": "English",
    "country": null,
-   "date": "2026-12-07"
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Is the north korea russia alliance on the rocks — dw.com",
+   "url": "https://www.dw.com/en/is-the-north-korea-russia-alliance-on-the-rocks/a-80170149",
+   "domain": "www.dw.com",
+   "language": "English",
+   "country": null,
+   "date": "2026-12-08"
   }
  ]
 }
