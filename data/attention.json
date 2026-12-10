@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T17:01+09:00",
+ "generated_at": "2026-12-10T20:38+09:00",
  "source": [
   "wikimedia-pageviews",
   "google-trends-kr-rss"
@@ -48,16 +48,6 @@
    "status": "normal"
   },
   "series": [
-   {
-    "date": "2026-10-10",
-    "total": 14604,
-    "documents": {
-     "North_Korea": 5191,
-     "Korean_War": 4106,
-     "Korean_Demilitarized_Zone": 847,
-     "Kim_Jong_Un": 4460
-    }
-   },
    {
     "date": "2026-10-11",
     "total": 15268,
@@ -655,8 +645,8 @@
   "hits": 0,
   "items": 10,
   "titles": [],
-  "date": "2026-12-09",
-  "samples": 30,
+  "date": "2026-12-10",
+  "samples": 31,
   "base_n": 27,
   "median": 0,
   "z": null,

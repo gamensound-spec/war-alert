@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-09T16:58+09:00",
- "today": "2026-12-09",
+ "generated_at": "2026-12-10T20:34+09:00",
+ "today": "2026-12-10",
  "recent_days": 30,
  "norm_labels": {
   "1": "일반 주의",
@@ -13,18 +13,13 @@
   {
    "source": "us_state",
    "name": "미 국무부 여행경보",
-   "error": null,
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://cadataapi.state.gov/api/TravelAdvisories",
    "level": 1,
    "level_norm": 1,
    "level_text": "Exercise Normal Precautions",
    "updated": "2025-05-28T09:00+09:00",
    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.kor.html",
-   "changed": null,
-   "latest": {
-    "date": "2025-05-28T09:00+09:00",
-    "title": "South Korea - Level 1: Exercise Normal Precautions",
-    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.kor.html"
-   }
+   "changed": null
   },
   {
    "source": "uk_fcdo",
@@ -33,12 +28,12 @@
    "level": 1,
    "level_norm": 1,
    "level_text": "No FCDO travel warning",
-   "updated": "2026-05-14T19:06+09:00",
+   "updated": "2026-12-09T19:33+09:00",
    "url": "https://www.gov.uk/foreign-travel-advice/south-korea",
    "changed": null,
    "latest": {
-    "date": "2026-05-14T19:06+09:00",
-    "title": "Updated information about submitting e-Arrivals cards when arriving in Korea (‘Entry requirements’ page).",
+    "date": "2026-12-09T19:33+09:00",
+    "title": "Updated information on K-ETA exemptions (‘Entry requirements’ page).",
     "url": "https://www.gov.uk/foreign-travel-advice/south-korea"
    }
   },
@@ -65,13 +60,13 @@
    "level": 0,
    "level_norm": 1,
    "level_text": "危険情報なし",
-   "updated": "2026-12-09T16:41+09:00",
+   "updated": "2026-12-10T20:16+09:00",
    "url": "https://www.anzen.mofa.go.jp/od/ryojiMail.html?countryCd=003",
    "changed": null,
    "latest": {
-    "date": "2026-11-17T15:11+09:00",
-    "title": "当館代表電話の不通（11月21日（土）午前9時～10時半）",
-    "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169084"
+    "date": "2026-12-10T16:51+09:00",
+    "title": "北朝鮮からの弾道ミサイルの可能性があるものの発射について(第2報)",
+    "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169493"
    }
   },
   {
@@ -138,9 +133,59 @@
    "changed": null
   }
  ],
- "recent": [],
+ "recent": [
+  {
+   "source": "일본 외무성 위험정보·영사메일",
+   "date": "2026-12-10T16:51+09:00",
+   "title": "北朝鮮からの弾道ミサイルの可能性があるものの発射について(第2報)",
+   "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169493",
+   "severity": "watch"
+  },
+  {
+   "source": "일본 외무성 위험정보·영사메일",
+   "date": "2026-12-10T16:51+09:00",
+   "title": "北朝鮮による弾道ミサイルの可能性があるものの発射（第２報）",
+   "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169492",
+   "severity": "watch"
+  },
+  {
+   "source": "일본 외무성 위험정보·영사메일",
+   "date": "2026-12-10T16:51+09:00",
+   "title": "北朝鮮によるミサイル発射（第２報）",
+   "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169491",
+   "severity": "watch"
+  },
+  {
+   "source": "일본 외무성 위험정보·영사메일",
+   "date": "2026-12-10T16:36+09:00",
+   "title": "北朝鮮による未詳の発射体発射（第１報）",
+   "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169490",
+   "severity": "watch"
+  },
+  {
+   "source": "일본 외무성 위험정보·영사메일",
+   "date": "2026-12-09T18:01+09:00",
+   "title": "北朝鮮による弾道ミサイルの可能性があるものの発射について(第2報)",
+   "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169461",
+   "severity": "watch"
+  },
+  {
+   "source": "일본 외무성 위험정보·영사메일",
+   "date": "2026-12-09T17:26+09:00",
+   "title": "北朝鮮によるミサイル発射（第２報）",
+   "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169459",
+   "severity": "watch"
+  },
+  {
+   "source": "일본 외무성 위험정보·영사메일",
+   "date": "2026-12-09T16:51+09:00",
+   "title": "北朝鮮による未詳の発射体発射（第１報）",
+   "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169456",
+   "severity": "watch"
+  }
+ ],
  "counts": {
   "critical": 0,
-  "watch": 0
+  "watch": 7
  }
 }

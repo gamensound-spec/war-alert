@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T17:01+09:00",
+ "generated_at": "2026-12-10T20:38+09:00",
  "source": "gdelt-gkg",
  "query": "(\"north korea\" OR \"korean peninsula\") (war OR missile OR attack OR invasion OR evacuation OR troops)",
  "config": {
@@ -9,17 +9,19 @@
   "z_alert": 3.0,
   "ratio_alert": 2.0
  },
- "alerts": [],
+ "alerts": [
+  "한반도 분쟁 기사량 급증: 평소의 6.2배 (z +4.7)"
+ ],
  "watch": [],
  "latest": {
-  "date": "2026-12-08",
-  "share": 0.179,
-  "count": 2,
-  "tone": -1.79435683905358,
+  "date": "2026-12-09",
+  "share": 4.606,
+  "count": 52,
+  "tone": -1.7981510402062695,
   "base_n": 28,
-  "median": 0.861,
-  "ratio": 0.21,
-  "z": -0.69
+  "median": 0.75,
+  "ratio": 6.15,
+  "z": 4.69
  },
  "series": [
   {
@@ -480,24 +482,113 @@
    "share": 0.179,
    "source": "gdelt-gkg",
    "partial": false
+  },
+  {
+   "date": "2026-12-09",
+   "count": 52,
+   "total": 112905,
+   "tone": -1.7981510402062695,
+   "share": 4.606,
+   "source": "gdelt-gkg",
+   "partial": false
   }
  ],
  "articles": [
   {
-   "title": "An axis without an alliance why russia china iran and north korea are closing ranks — dailyexcelsior.com",
-   "url": "https://www.dailyexcelsior.com/an-axis-without-an-alliance-why-russia-china-iran-and-north-korea-are-closing-ranks/",
-   "domain": "www.dailyexcelsior.com",
+   "title": "North korea kim jong un turns to crowdfunding to build his warships — cyprusnews.eu",
+   "url": "https://cyprusnews.eu/cnn-kosmos/north-korea-kim-jong-un-turns-to-crowdfunding-to-build-his-warships/",
+   "domain": "cyprusnews.eu",
    "language": "English",
    "country": null,
-   "date": "2026-12-08"
+   "date": "2026-12-09"
   },
   {
-   "title": "Is the north korea russia alliance on the rocks — dw.com",
-   "url": "https://www.dw.com/en/is-the-north-korea-russia-alliance-on-the-rocks/a-80170149",
+   "title": "Japan issues emergency alert as north korea fires suspected ballistic missile — businesstoday.in",
+   "url": "https://www.businesstoday.in/world/story/japan-issues-emergency-alert-as-north-korea-fires-suspected-ballistic-missile-572120-2026-12-09",
+   "domain": "www.businesstoday.in",
+   "language": "English",
+   "country": null,
+   "date": "2026-12-09"
+  },
+  {
+   "title": "South korea says north korea launched an unidentified projectile toward the sea — brandonsun.com",
+   "url": "https://www.brandonsun.com/world/2026/12/09/south-korea-says-north-korea-launched-an-unidentified-projectile-toward-the-sea",
+   "domain": "www.brandonsun.com",
+   "language": "English",
+   "country": null,
+   "date": "2026-12-09"
+  },
+  {
+   "title": "North korea fires ballistic missile towards sea off east coast report — timesofindia.indiatimes.com",
+   "url": "https://timesofindia.indiatimes.com/world/rest-of-world/north-korea-fires-ballistic-missile-towards-sea-off-east-coast-report/articleshow/136585454.cms",
+   "domain": "timesofindia.indiatimes.com",
+   "language": "English",
+   "country": null,
+   "date": "2026-12-09"
+  },
+  {
+   "title": "North korea fires possible ballistic missile into the sea — dominicanrepublicpost.com",
+   "url": "https://dominicanrepublicpost.com/north-korea-fires-possible-ballistic-missile-into-the-sea/",
+   "domain": "dominicanrepublicpost.com",
+   "language": "English",
+   "country": null,
+   "date": "2026-12-09"
+  },
+  {
+   "title": "North korea fires unidentified projectile toward east sea — news.az",
+   "url": "https://news.az/news/north-korea-fires-unidentified-projectile-toward-east-sea",
+   "domain": "news.az",
+   "language": "English",
+   "country": null,
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Is the russia north korea alliance on the rocks — dw.com",
+   "url": "https://www.dw.com/en/is-the-russia-north-korea-alliance-on-the-rocks/a-80170149",
    "domain": "www.dw.com",
    "language": "English",
    "country": null,
-   "date": "2026-12-08"
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Article 532e 8e8c — yakimaherald.com",
+   "url": "https://www.yakimaherald.com/news/nation_and_world/world/south-korea-says-north-korea-launched-an-unidentified-projectile-toward-the-sea/article_d5072329-6264-532e-8e8c-9cfc02ced231.html",
+   "domain": "www.yakimaherald.com",
+   "language": "English",
+   "country": null,
+   "date": "2026-12-09"
+  },
+  {
+   "title": "North korea fires at least suspected ballistic missiles near japan kim jong un china… — hindustantimes.com",
+   "url": "https://www.hindustantimes.com/world-news/north-korea-fires-at-least-2-suspected-ballistic-missiles-near-japan-kim-jong-un-china-visit-south-korea-101796804473008.html",
+   "domain": "www.hindustantimes.com",
+   "language": "English",
+   "country": null,
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Ww3 fears explode north korea — express.co.uk",
+   "url": "https://www.express.co.uk/news/world/2272724/ww3-fears-explode-north-korea",
+   "domain": "www.express.co.uk",
+   "language": "English",
+   "country": null,
+   "date": "2026-12-09"
+  },
+  {
+   "title": "South korea says north korea launched unidentified projectile toward sea — asiaone.com",
+   "url": "https://www.asiaone.com/asia/south-korea-says-north-korea-launched-unidentified-projectile-toward-sea",
+   "domain": "www.asiaone.com",
+   "language": "English",
+   "country": null,
+   "date": "2026-12-09"
+  },
+  {
+   "title": "North korea fires at least one unidentified projectile into sea of japan seoul says — euronews.com",
+   "url": "https://www.euronews.com/2026/12/09/north-korea-fires-at-least-one-unidentified-projectile-into-sea-of-japan-seoul-says",
+   "domain": "www.euronews.com",
+   "language": "English",
+   "country": null,
+   "date": "2026-12-09"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T17:01+09:00",
+ "generated_at": "2026-12-10T20:38+09:00",
  "source": "google-news-rss",
  "config": {
   "groups": {
@@ -51,23 +51,21 @@
   "group_delay_seconds": 2,
   "method": "group hits_24h vs preceding 28 calendar days of same group hits_24h; median/MAD * 1.4826"
  },
- "status": "watch",
+ "status": "muted",
  "alerts": [],
- "watch": [
-  "비전투원 후송 관련 공개 보도 증가 (24시간 7건)"
- ],
+ "watch": [],
  "groups": {
   "evac": {
-   "hits_24h": 7,
-   "hits_7d": 21,
+   "hits_24h": 2,
+   "hits_7d": 18,
    "training_7d": 0,
-   "sources_24h": 7,
-   "date": "2026-12-09",
+   "sources_24h": 2,
+   "date": "2026-12-10",
    "base_n": 25,
    "median": 0,
    "z": null,
-   "status": "watch",
-   "note": "평소 0건 대비 7건 · MAD 0"
+   "status": "normal",
+   "note": "평소 0건 대비 2건 · MAD 0"
   },
   "readiness": {
    "hits_24h": 0,
@@ -79,14 +77,15 @@
    "median": 0,
    "z": null,
    "status": "muted",
-   "note": "평소 0건 대비 0건 · MAD 0"
+   "note": "평소 0건 대비 0건 · MAD 0",
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22force+protection+condition%22+OR+FPCON+OR+%22heightened+alert%22+OR+%22alert+status%22%29+%28USFK+OR+%22U.S.+Forces+Korea%22%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen"
   },
   "families": {
    "hits_24h": 0,
    "hits_7d": 0,
    "training_7d": 0,
    "sources_24h": 0,
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "base_n": 27,
    "median": 0,
    "z": null,
@@ -95,6 +94,18 @@
   }
  },
  "headlines": [
+  {
+   "title": "해외 전문가 \"트럼프 주한미군 철수 지시할 가능성 낮아, 미국 군사 영향력에 중요\" - 비즈니스포스트",
+   "source": "비즈니스포스트",
+   "date": "2026-12-10T10:34:22+09:00",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE52ZHRpa1IwQmFuXzNOa2U5M0FGVnVzbjB5Vm9uWjBDQmtEUzMxbDdTYUxUZWUtSVBNMWJsaEtuc2gzekVlZ3N3TGE2ZzJld3NnV3dLWkRFYmtVTGVUdmpGRHZVUF9Zb3ZsaktNNTFTWUttbnc?oc=5"
+  },
+  {
+   "title": "트럼프 '미군 철수' 엄포 속…韓, 1200억 들여 주한미군 학교 지어준다 - 뉴스1",
+   "source": "뉴스1",
+   "date": "2026-12-10T07:18:40+09:00",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hQnNybXktbUxmdWhJOFdfQUM4Mnhjemp2XzNFZFY2MS00c0o1U2otLWJMazBjWTBrYlFpbnNfejRhUUxDNXQ0b05hWHMtblpZTVRlWGR2ejk?oc=5"
+  },
   {
    "title": "트럼프, 셧다운 시 아시아·유럽 미군 철수 가능성 거론 - 내외뉴스통신",
    "source": "내외뉴스통신",
@@ -130,18 +141,9 @@
    "source": "법치뉴스",
    "date": "2026-12-08T20:18:07+09:00",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WM3RZVUNJYUZpM0tkdmZyTnRZLTVwblg2MUowQVlocEk0djM4UWFiRk81SjNXRWdqQ3Q5VEpnaU51M1dyQmJpN2Zrelo3UUdfZG5aREUtWnVKR1lnM0FoZ0R4bzE?oc=5"
-  },
-  {
-   "title": "트럼프 “셧다운 땐 해외 미군 철수… 한일도 영향” - 서울신문",
-   "source": "서울신문",
-   "date": "2026-12-08T18:04:15+09:00",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1vZUFHZUMxLUxCbGhBZFc1aUV0SUZvbVVnTENYQ0drUXBuU3p5S2xxN19mNkx3VjNiMXhpc1JTNVY3c0M2cFhjYi10MmkzM3lScmpkck1zUQ?oc=5"
-  },
-  {
-   "title": "트럼프, 주한 미군 철수 협박으론 부족했나? 셧다운 예고에 '초강수' [지금이뉴스] - YTN",
-   "source": "YTN",
-   "date": "2026-12-08T16:45:00+09:00",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CY3poaXBpdnVNcmZqWmVDLXhsY29yRnVJNTFoSFctOThTTE9OUjJnTFVxM1duWUdpbjkxZngyREJNZVVIcUZJWExHMkVSU0V0WGtUVkxESkFkWUJhSW9sd21ZQ0g4SzVrQUF5RXR6aTRubUx4ZXc?oc=5"
   }
- ]
+ ],
+ "error": {
+  "readiness": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22force+protection+condition%22+OR+FPCON+OR+%22heightened+alert%22+OR+%22alert+status%22%29+%28USFK+OR+%22U.S.+Forces+Korea%22%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen"
+ }
 }
