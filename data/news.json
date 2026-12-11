@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T20:38+09:00",
+ "generated_at": "2026-12-11T21:22+09:00",
  "source": "gdelt-gkg",
  "query": "(\"north korea\" OR \"korean peninsula\") (war OR missile OR attack OR invasion OR evacuation OR troops)",
  "config": {
@@ -10,18 +10,18 @@
   "ratio_alert": 2.0
  },
  "alerts": [
-  "한반도 분쟁 기사량 급증: 평소의 6.2배 (z +4.7)"
+  "한반도 분쟁 기사량 급증: 평소의 11.9배 (z +9.3)"
  ],
  "watch": [],
  "latest": {
-  "date": "2026-12-09",
-  "share": 4.606,
-  "count": 52,
-  "tone": -1.7981510402062695,
+  "date": "2026-12-10",
+  "share": 10.267,
+  "count": 115,
+  "tone": 0.25171154711159677,
   "base_n": 28,
-  "median": 0.75,
-  "ratio": 6.15,
-  "z": 4.69
+  "median": 0.861,
+  "ratio": 11.92,
+  "z": 9.33
  },
  "series": [
   {
@@ -491,104 +491,113 @@
    "share": 4.606,
    "source": "gdelt-gkg",
    "partial": false
+  },
+  {
+   "date": "2026-12-10",
+   "count": 115,
+   "total": 112014,
+   "tone": 0.25171154711159677,
+   "share": 10.267,
+   "source": "gdelt-gkg",
+   "partial": false
   }
  ],
  "articles": [
   {
-   "title": "North korea kim jong un turns to crowdfunding to build his warships — cyprusnews.eu",
-   "url": "https://cyprusnews.eu/cnn-kosmos/north-korea-kim-jong-un-turns-to-crowdfunding-to-build-his-warships/",
-   "domain": "cyprusnews.eu",
+   "title": "Us and south korea reaffirm north korea denuclearisation goal amid missile tests — slguardian.org",
+   "url": "https://slguardian.org/us-and-south-korea-reaffirm-north-korea-denuclearisation-goal-amid-missile-tests/",
+   "domain": "slguardian.org",
    "language": "English",
    "country": null,
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   },
   {
-   "title": "Japan issues emergency alert as north korea fires suspected ballistic missile — businesstoday.in",
-   "url": "https://www.businesstoday.in/world/story/japan-issues-emergency-alert-as-north-korea-fires-suspected-ballistic-missile-572120-2026-12-09",
-   "domain": "www.businesstoday.in",
+   "title": "Article 30a4 5bd7 9c12 — goskagit.com",
+   "url": "http://www.goskagit.com/news/world/north-korea-performs-ballistic-missile-tests-for-2nd-consecutive-day/article_5800257b-30a4-5bd7-9c12-321a52241dfe.html",
+   "domain": "www.goskagit.com",
    "language": "English",
    "country": null,
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   },
   {
-   "title": "South korea says north korea launched an unidentified projectile toward the sea — brandonsun.com",
-   "url": "https://www.brandonsun.com/world/2026/12/09/south-korea-says-north-korea-launched-an-unidentified-projectile-toward-the-sea",
-   "domain": "www.brandonsun.com",
-   "language": "English",
-   "country": null,
-   "date": "2026-12-09"
-  },
-  {
-   "title": "North korea fires ballistic missile towards sea off east coast report — timesofindia.indiatimes.com",
-   "url": "https://timesofindia.indiatimes.com/world/rest-of-world/north-korea-fires-ballistic-missile-towards-sea-off-east-coast-report/articleshow/136585454.cms",
-   "domain": "timesofindia.indiatimes.com",
-   "language": "English",
-   "country": null,
-   "date": "2026-12-09"
-  },
-  {
-   "title": "North korea fires possible ballistic missile into the sea — dominicanrepublicpost.com",
-   "url": "https://dominicanrepublicpost.com/north-korea-fires-possible-ballistic-missile-into-the-sea/",
-   "domain": "dominicanrepublicpost.com",
-   "language": "English",
-   "country": null,
-   "date": "2026-12-09"
-  },
-  {
-   "title": "North korea fires unidentified projectile toward east sea — news.az",
-   "url": "https://news.az/news/north-korea-fires-unidentified-projectile-toward-east-sea",
+   "title": "North korea fires suspected ballistic missile a day after previous launches — news.az",
+   "url": "https://news.az/news/north-korea-fires-suspected-ballistic-missile-a-day-after-previous-launches",
    "domain": "news.az",
    "language": "English",
    "country": null,
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   },
   {
-   "title": "Is the russia north korea alliance on the rocks — dw.com",
-   "url": "https://www.dw.com/en/is-the-russia-north-korea-alliance-on-the-rocks/a-80170149",
-   "domain": "www.dw.com",
+   "title": "Article adab 511a bf73 — dailyadvance.com",
+   "url": "http://www.dailyadvance.com/news/world/north-korea-performs-ballistic-missile-tests-for-2nd-consecutive-day/article_6a5e5dd4-adab-511a-bf73-c0f488f6b59f.html",
+   "domain": "www.dailyadvance.com",
    "language": "English",
    "country": null,
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   },
   {
-   "title": "Article 532e 8e8c — yakimaherald.com",
-   "url": "https://www.yakimaherald.com/news/nation_and_world/world/south-korea-says-north-korea-launched-an-unidentified-projectile-toward-the-sea/article_d5072329-6264-532e-8e8c-9cfc02ced231.html",
-   "domain": "www.yakimaherald.com",
+   "title": "North korea increases missile activity launches projectile into the sea of japan — economictimes.indiatimes.com",
+   "url": "https://economictimes.indiatimes.com/news/defence/north-korea-increases-missile-activity-launches-projectile-into-the-sea-of-japan/articleshow/136616861.cms",
+   "domain": "economictimes.indiatimes.com",
    "language": "English",
    "country": null,
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   },
   {
-   "title": "North korea fires at least suspected ballistic missiles near japan kim jong un china… — hindustantimes.com",
-   "url": "https://www.hindustantimes.com/world-news/north-korea-fires-at-least-2-suspected-ballistic-missiles-near-japan-kim-jong-un-china-visit-south-korea-101796804473008.html",
-   "domain": "www.hindustantimes.com",
+   "title": "North korea launches fresh ballistic missile as japan sounds alarm over second straight… — timesofindia.indiatimes.com",
+   "url": "https://timesofindia.indiatimes.com/world/rest-of-world/north-korea-launches-fresh-ballistic-missile-as-japan-sounds-alarm-over-second-straight-day-of-tests/articleshow/136616263.cms",
+   "domain": "timesofindia.indiatimes.com",
    "language": "English",
    "country": null,
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   },
   {
-   "title": "Ww3 fears explode north korea — express.co.uk",
-   "url": "https://www.express.co.uk/news/world/2272724/ww3-fears-explode-north-korea",
-   "domain": "www.express.co.uk",
+   "title": "Article af4f a74e — thegazette.com",
+   "url": "http://www.thegazette.com/news/world/north-korea-performs-ballistic-missile-tests-for-2nd-consecutive-day/article_bde5147d-af4f-5889-a74e-c04dea925f5d.html",
+   "domain": "www.thegazette.com",
    "language": "English",
    "country": null,
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   },
   {
-   "title": "South korea says north korea launched unidentified projectile toward sea — asiaone.com",
-   "url": "https://www.asiaone.com/asia/south-korea-says-north-korea-launched-unidentified-projectile-toward-sea",
-   "domain": "www.asiaone.com",
+   "title": "Article 8b8b ba90 — ktbs.com",
+   "url": "https://www.ktbs.com/news/national/north-korea-performs-ballistic-missile-tests-for-2nd-consecutive-day/article_1aaecd57-8b8b-5266-ba90-14c190b56cba.html",
+   "domain": "www.ktbs.com",
    "language": "English",
    "country": null,
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   },
   {
-   "title": "North korea fires at least one unidentified projectile into sea of japan seoul says — euronews.com",
-   "url": "https://www.euronews.com/2026/12/09/north-korea-fires-at-least-one-unidentified-projectile-into-sea-of-japan-seoul-says",
-   "domain": "www.euronews.com",
+   "title": "North korea fires at least one unidentified projectile says south korean military — freemalaysiatoday.com",
+   "url": "https://www.freemalaysiatoday.com/category/world/2026/12/10/north-korea-fires-at-least-one-unidentified-projectile-says-south-korean-military",
+   "domain": "www.freemalaysiatoday.com",
    "language": "English",
    "country": null,
-   "date": "2026-12-09"
+   "date": "2026-12-10"
+  },
+  {
+   "title": "North korea performs ballistic missile tests for 2nd consecutive day — clickorlando.com",
+   "url": "https://www.clickorlando.com/news/2026/12/10/north-korea-performs-ballistic-missile-tests-for-2nd-consecutive-day/",
+   "domain": "www.clickorlando.com",
+   "language": "English",
+   "country": null,
+   "date": "2026-12-10"
+  },
+  {
+   "title": "North korea ballistic missile launches — mirror.co.uk",
+   "url": "https://www.mirror.co.uk/news/world-news/north-korea-ballistic-missile-launches-37962855",
+   "domain": "www.mirror.co.uk",
+   "language": "English",
+   "country": null,
+   "date": "2026-12-10"
+  },
+  {
+   "title": "North korea warships crowdfunding donations — stripes.com",
+   "url": "https://www.stripes.com/theaters/asia_pacific/2026-12-10/north-korea-warships-crowdfunding-donations-23718220.html",
+   "domain": "www.stripes.com",
+   "language": "English",
+   "country": null,
+   "date": "2026-12-10"
   }
  ]
 }

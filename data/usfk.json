@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T20:38+09:00",
+ "generated_at": "2026-12-11T21:22+09:00",
  "source": "google-news-rss",
  "config": {
   "groups": {
@@ -56,36 +56,35 @@
  "watch": [],
  "groups": {
   "evac": {
-   "hits_24h": 2,
-   "hits_7d": 18,
+   "hits_24h": 0,
+   "hits_7d": 20,
    "training_7d": 0,
-   "sources_24h": 2,
-   "date": "2026-12-10",
+   "sources_24h": 0,
+   "date": "2026-12-11",
    "base_n": 25,
    "median": 0,
    "z": null,
    "status": "normal",
-   "note": "평소 0건 대비 2건 · MAD 0"
+   "note": "평소 0건 대비 0건 · MAD 0"
   },
   "readiness": {
    "hits_24h": 0,
    "hits_7d": 0,
    "training_7d": 0,
    "sources_24h": 0,
-   "date": "2026-12-09",
-   "base_n": 25,
-   "median": 0,
+   "date": "2026-12-11",
+   "base_n": 24,
+   "median": 0.0,
    "z": null,
    "status": "muted",
-   "note": "평소 0건 대비 0건 · MAD 0",
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22force+protection+condition%22+OR+FPCON+OR+%22heightened+alert%22+OR+%22alert+status%22%29+%28USFK+OR+%22U.S.+Forces+Korea%22%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen"
+   "note": "평소 0건 대비 0건 · MAD 0"
   },
   "families": {
    "hits_24h": 0,
    "hits_7d": 0,
    "training_7d": 0,
    "sources_24h": 0,
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "base_n": 27,
    "median": 0,
    "z": null,
@@ -125,6 +124,12 @@
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGVXFqT2F2eFROa2dQZlhZUGFMWnU5LW1wVUpMYlRncnJNV2hFZ0VrSjN2WXdxUHFMSUF2VHozd0l1YWk3RGFMTFZRYldOdGtOUXUwdmRIOENJODk4MmdaTjFzaF9YdFdJdU5JMVRmWQ?oc=5"
   },
   {
+   "title": "트럼프, 셧다운 앞세운 해외 미군 철수 압박 - OBC 뉴스",
+   "source": "OBC 뉴스",
+   "date": "2026-12-08T21:34:46+09:00",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Eamt5YU5qWmNBc0RPcEpnYXRVM0NXTjVlMjQzVlBGNW5MWUlIQUJMS3hJck42clNaOWlySGZnbUJ2ZTBENHhGY1BIVWZyV3I4d1lOUW9PT2ZfNFUwV3EtbzV2MVNnVmNISnc?oc=5"
+  },
+  {
    "title": "트럼프 \"셧다운 되면 미군 철수…주한미군 영향\" - OBS경인TV",
    "source": "OBS경인TV",
    "date": "2026-12-08T20:45:45+09:00",
@@ -135,15 +140,6 @@
    "source": "MBC 뉴스",
    "date": "2026-12-08T20:40:59+09:00",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9JOS0wRC1ZdDNSV3BQVE5TSnlYZDRLMUJrTHJUbF92a09sZGpyUFJYeXM2TDZNZm5WZmx3a1lvSkRRR1BTTnYwd01JUEVSX0FOUi0tbTRxX20wVWQzN3hTUXBfSDU5akdicHNpNmNtQzJsOGZ1VW80cdIBeEFVX3lxTFBxaV95VWN0Y2lOOTE4d1AzTUZYb0RPOFpSUDNoYmlJZmpWeU9Zc2dRMGxhMXVHZ1kxMElzS3BIeFp2X0hIcERlUlVPaUdORDBDekJTZUJzcVZUbUJvYldmdlJhU0dpYy00WlBZcDNXY3pQTHpvVnJ6bA?oc=5"
-  },
-  {
-   "title": "트럼프 \"셧다운 땐 해외 미군 철수\"…한국·일본도 지목 - 법치뉴스",
-   "source": "법치뉴스",
-   "date": "2026-12-08T20:18:07+09:00",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WM3RZVUNJYUZpM0tkdmZyTnRZLTVwblg2MUowQVlocEk0djM4UWFiRk81SjNXRWdqQ3Q5VEpnaU51M1dyQmJpN2Zrelo3UUdfZG5aREUtWnVKR1lnM0FoZ0R4bzE?oc=5"
   }
- ],
- "error": {
-  "readiness": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22force+protection+condition%22+OR+FPCON+OR+%22heightened+alert%22+OR+%22alert+status%22%29+%28USFK+OR+%22U.S.+Forces+Korea%22%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen"
- }
+ ]
 }
