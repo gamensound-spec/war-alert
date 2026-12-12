@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-11T21:20+09:00",
- "today": "2026-12-11",
+ "generated_at": "2026-12-12T21:30+09:00",
+ "today": "2026-12-12",
  "recent_days": 30,
  "norm_labels": {
   "1": "일반 주의",
@@ -45,18 +45,13 @@
   {
    "source": "canada",
    "name": "캐나다 여행경보",
-   "error": null,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='data.international.gc.ca', port=443): Max retries exceeded with url: /travel-voyage/index-alpha-eng.json (Caused by ConnectTimeoutError(<HTTPSConnection(host=",
    "level": 0,
    "level_norm": 1,
    "level_text": "Exercise normal security precautions",
    "updated": "2026-11-27T20:45+09:00",
    "url": "https://travel.gc.ca/destinations/south-korea",
-   "changed": null,
-   "latest": {
-    "date": "2026-11-27T20:45+09:00",
-    "title": "Entry and exit requirements section – updated information on exemption from the Korea Electronic Travel Authority (K-ETA)",
-    "url": "https://travel.gc.ca/destinations/south-korea"
-   }
+   "changed": null
   },
   {
    "source": "japan",
@@ -65,7 +60,7 @@
    "level": 0,
    "level_norm": 1,
    "level_text": "危険情報なし",
-   "updated": "2026-12-11T21:06+09:00",
+   "updated": "2026-12-12T21:05+09:00",
    "url": "https://www.anzen.mofa.go.jp/od/ryojiMail.html?countryCd=003",
    "changed": null,
    "latest": {
@@ -77,13 +72,18 @@
   {
    "source": "germany",
    "name": "독일 외무부",
-   "error": "HTTPError: 400 Client Error: Bad Request for url: https://www.auswaertiges-amt.de/.enodia/challenge?redirect=%2Fopendata%2Ftravelwarning",
+   "error": null,
    "level": 1,
    "level_norm": 1,
    "level_text": "Keine Reisewarnung (경고 없음)",
    "updated": "2026-11-30T18:57+09:00",
    "url": "https://www.auswaertiges-amt.de/de/service/laender/korearepublik-node/korearepubliksicherheit-216132",
-   "changed": null
+   "changed": null,
+   "latest": {
+    "date": "2026-11-30T18:57+09:00",
+    "title": "<br><span>Einreise und Zoll – Visum: K-ETA</span><br><span>Redaktionelle Änderungen</span>",
+    "url": "https://www.auswaertiges-amt.de/de/service/laender/korearepublik-node/korearepubliksicherheit-216132"
+   }
   },
   {
    "source": "newzealand",

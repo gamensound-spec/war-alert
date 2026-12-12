@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T21:22+09:00",
+ "generated_at": "2026-12-12T21:34+09:00",
  "source": "google-news-rss",
  "config": {
   "groups": {
@@ -57,10 +57,10 @@
  "groups": {
   "evac": {
    "hits_24h": 0,
-   "hits_7d": 20,
+   "hits_7d": 21,
    "training_7d": 0,
    "sources_24h": 0,
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "base_n": 25,
    "median": 0,
    "z": null,
@@ -72,7 +72,7 @@
    "hits_7d": 0,
    "training_7d": 0,
    "sources_24h": 0,
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "base_n": 24,
    "median": 0.0,
    "z": null,
@@ -84,7 +84,7 @@
    "hits_7d": 0,
    "training_7d": 0,
    "sources_24h": 0,
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "base_n": 27,
    "median": 0,
    "z": null,
@@ -93,6 +93,12 @@
   }
  },
  "headlines": [
+  {
+   "title": "트럼프 “해외 주둔 미군 철수, 미국 더 안전하게 할 수도” - SPN 서울평양뉴스",
+   "source": "SPN 서울평양뉴스",
+   "date": "2026-12-11T07:42:13+09:00",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE11VF9sQnJ0eEJnemtIVGVhamltQ1poRm1leFlNMmhDekVOY0l5dVRVekpIWkhuS2RuU25UdXZaaWZOSGdTcXVWVGJkNXFiVXhRVTd6TkJZVjc5Y0RqQjIzVE1XZ2QtMjlDSDB3?oc=5"
+  },
   {
    "title": "해외 전문가 \"트럼프 주한미군 철수 지시할 가능성 낮아, 미국 군사 영향력에 중요\" - 비즈니스포스트",
    "source": "비즈니스포스트",
@@ -104,12 +110,6 @@
    "source": "뉴스1",
    "date": "2026-12-10T07:18:40+09:00",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hQnNybXktbUxmdWhJOFdfQUM4Mnhjemp2XzNFZFY2MS00c0o1U2otLWJMazBjWTBrYlFpbnNfejRhUUxDNXQ0b05hWHMtblpZTVRlWGR2ejk?oc=5"
-  },
-  {
-   "title": "트럼프, 셧다운 시 아시아·유럽 미군 철수 가능성 거론 - 내외뉴스통신",
-   "source": "내외뉴스통신",
-   "date": "2026-12-09T11:30:43+09:00",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FMWwtMUZxMllkaC1HMk9YMTFJMElYc0p1aS1NQWNBVFBxMHVUWXVYSUtyN2NHMGZ6RURiWFZsSmluMG5kZWJZM3o2cjYzdlpib1J2NVFwSGR6SkRoY203bTNtcmV2WGIxaFRnTkx30gFwQVVfeXFMUG1WSTVERnhSYlBYbzNURVNlakQ1TDRUMEZOSFBESVdId0diMWZKa3dYbUZVaE5mSHJlNU5CQk8xZ2c1dDVyX1hya2JiU0c3RHVSOThJZ3RueURvekN3RFdNcENpa3hmMHpnM2VLR29tag?oc=5"
   },
   {
    "title": "산안 협상 불발 시 주한미군 철수 카드 꺼낸 트럼프, 동맹국 안보까지 압박 수단 삼아 - 한국안전뉴스",
@@ -124,6 +124,12 @@
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGVXFqT2F2eFROa2dQZlhZUGFMWnU5LW1wVUpMYlRncnJNV2hFZ0VrSjN2WXdxUHFMSUF2VHozd0l1YWk3RGFMTFZRYldOdGtOUXUwdmRIOENJODk4MmdaTjFzaF9YdFdJdU5JMVRmWQ?oc=5"
   },
   {
+   "title": "[사설] 또 해외 미군 철수 압박한 트럼프… 긴밀한 소통을 - 세계일보",
+   "source": "세계일보",
+   "date": "2026-12-08T23:21:18+09:00",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OUnptQmtickkyQ24xY0pTWldlV2o5SjY4S2RQTFVuTm9ldHdpZzVOcG9Sc1lBUHJYN1VmQjhzZjgzRmR4bGt0TTJRYzg3RmpuVkVvQW9GUEcwYmFSTmRaN25nNUhnMWZaM1HSAVRBVV95cUxQTVNOWVUtbmYzMTJQenlMU2RxWGVCM3YzQ0Q5X0lnanZSYnRUeFhYdENqY1BDaDJmUlBEYW5scU1pRkZ1NzdHWmtrSVp3VHdGVW93LVo?oc=5"
+  },
+  {
    "title": "트럼프, 셧다운 앞세운 해외 미군 철수 압박 - OBC 뉴스",
    "source": "OBC 뉴스",
    "date": "2026-12-08T21:34:46+09:00",
@@ -134,12 +140,6 @@
    "source": "OBS경인TV",
    "date": "2026-12-08T20:45:45+09:00",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE56Y0lGbVVWVzhnZFlrSHhJUmUwejF2UzZNNjJ3dm1UbzVVbnU4MzlrdnRGLWJUTFFUVnpGdFl5bUV2X3Y4QTBfMnVGd1JmN09SUFdkTTFybkN6SFNCNjlrZTFtb2dxcDVPUk9RQ2p3?oc=5"
-  },
-  {
-   "title": "\"셧다운 시 미군 철수‥한국도 영향권\"‥'벼랑 끝 전술' 써봤자 - MBC 뉴스",
-   "source": "MBC 뉴스",
-   "date": "2026-12-08T20:40:59+09:00",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9JOS0wRC1ZdDNSV3BQVE5TSnlYZDRLMUJrTHJUbF92a09sZGpyUFJYeXM2TDZNZm5WZmx3a1lvSkRRR1BTTnYwd01JUEVSX0FOUi0tbTRxX20wVWQzN3hTUXBfSDU5akdicHNpNmNtQzJsOGZ1VW80cdIBeEFVX3lxTFBxaV95VWN0Y2lOOTE4d1AzTUZYb0RPOFpSUDNoYmlJZmpWeU9Zc2dRMGxhMXVHZ1kxMElzS3BIeFp2X0hIcERlUlVPaUdORDBDekJTZUJzcVZUbUJvYldmdlJhU0dpYy00WlBZcDNXY3pQTHpvVnJ6bA?oc=5"
   }
  ]
 }
